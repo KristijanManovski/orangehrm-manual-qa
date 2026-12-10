@@ -1,118 +1,85 @@
 
-# Test Data – OrangeHRM
+# OrangeHRM – Test Data
 
-## 1. Document Information
+## 1. Overview
 
-| Field | Details |
+This document describes the test data required for manual testing of the Admin, PIM, and Leave modules in the OrangeHRM Open Source demo application.
+
+Test data will be selected from the available demo application records during test execution.
+
+No real personal or sensitive information will be documented in this project.
+
+## 2. Test Data Guidelines
+
+- Use existing demo records whenever possible.
+- Verify that selected records are available before executing a test.
+- Record the selected test data in the execution results when necessary.
+- Do not assume that demo records remain unchanged between sessions.
+- Do not create, delete, or modify records unless the test explicitly requires a controlled action.
+- Do not submit leave assignments during form verification.
+- Do not modify shared application configuration.
+- Do not include real personal information in screenshots or documentation.
+
+## 3. Admin Module Test Data
+
+| Test Case ID | Required Data | Selection Method |
+|---|---|---|
+| TC-ADM-001 | None | Page and UI verification |
+| TC-ADM-002 | Existing username | Select an available username from the System Users table |
+| TC-ADM-003 | Available user role | Select an existing role, such as Admin or ESS |
+| TC-ADM-004 | None | Review the available Nationalities list |
+
+## 4. PIM Module Test Data
+
+| Test Case ID | Required Data | Selection Method |
+|---|---|---|
+| TC-PIM-001 | None | Page and UI verification |
+| TC-PIM-002 | Existing employee name | Select an available employee from the Employee List |
+| TC-PIM-003 | Existing Employee ID | Select an available ID from the Employee List |
+| TC-PIM-004 | Existing search criteria | Use available search values before testing Reset |
+| TC-PIM-005 | None | Form and UI verification only |
+| TC-PIM-006 | None | Review available Employee Reports |
+
+## 5. Leave Module Test Data
+
+| Test Case ID | Required Data | Selection Method |
+|---|---|---|
+| TC-LEAVE-001 | None | Page and UI verification |
+| TC-LEAVE-002 | Valid From Date and To Date | Select a date range appropriate for the available demo records |
+| TC-LEAVE-003 | Pending Approval | Select the available status from the dropdown |
+| TC-LEAVE-004 | None | Form and UI verification only |
+| TC-LEAVE-005 | None | Review available configuration options without changing settings |
+| TC-LEAVE-006 | None | Review available Leave Reports |
+
+## 6. Test Data Selection Record
+
+The following information should be recorded during execution when applicable:
+
+| Field | Value |
 |---|---|
-| Project | OrangeHRM Manual QA Testing |
-| Application | OrangeHRM Open Source Demo |
-| Version | OrangeHRM OS 5.9.1 |
-| Document Type | Test Data |
-| Testing Type | Manual Functional Testing |
-| Status | Prepared – Execution Pending |
+| Test Case ID | To be completed during execution |
+| Selected Username | To be completed if applicable |
+| Selected Employee Name | To be completed if applicable |
+| Selected Employee ID | To be completed if applicable |
+| Selected User Role | To be completed if applicable |
+| Selected Date Range | To be completed if applicable |
+| Execution Date | To be completed during execution |
 
-## 2. Purpose
+## 7. Data Safety
 
-This document defines the test data required for executing manual test cases in the OrangeHRM demo application.
+The OrangeHRM demo environment may be shared with other users.
 
-Only test data needed for the planned Admin, PIM and Leave testing activities is included.
+For this reason:
 
-No real personal or confidential employee information will be used.
+- Existing records will be preferred for search and filter testing.
+- Add Employee and Assign Leave tests will be limited to form inspection unless a safe, controlled test is planned.
+- No existing employee records will be deleted or edited.
+- No leave requests will be approved, rejected, or cancelled.
+- No configuration settings will be changed.
+- Any unexpected change to shared demo data will be avoided and documented if observed.
 
-## 3. Admin Test Data
+## 8. Current Status
 
-### 3.1 User Management
+Test data requirements have been documented.
 
-| Data ID | Field | Test Data | Purpose |
-|---|---|---|---|
-| ADM-DATA-001 | Username | Existing demo username | Verify username search |
-| ADM-DATA-002 | User Role | Admin | Verify role filtering |
-| ADM-DATA-003 | User Role | ESS | Verify role filtering |
-| ADM-DATA-004 | Status | Enabled | Verify status filtering |
-| ADM-DATA-005 | Username | Non-existing username | Verify search with no matching records |
-
-Note: Existing demo usernames should only be used for read-only search testing.
-
-### 3.2 Nationalities
-
-| Data ID | Field | Test Data | Purpose |
-|---|---|---|---|
-| ADM-DATA-006 | Nationality | Albanian | Verify nationality records |
-| ADM-DATA-007 | Nationality | American | Verify nationality records |
-| ADM-DATA-008 | Nationality | Non-existing nationality | Verify search behavior, if search is available |
-
-## 4. PIM Test Data
-
-### 4.1 Employee Search
-
-| Data ID | Field | Test Data | Purpose |
-|---|---|---|---|
-| PIM-DATA-001 | Employee Name | Abdulrahman Mohammed Alturaigi | Verify employee name search |
-| PIM-DATA-002 | Employee ID | 1234567 | Verify Employee ID search |
-| PIM-DATA-003 | Employment Status | Full-Time Permanent | Verify employment status filter |
-| PIM-DATA-004 | Employee Name | Non-existing employee | Verify no matching results |
-
-The listed employee data was observed in the public demo during the initial application review. Verify that it is still available before execution.
-
-### 4.2 Add Employee Form
-
-| Data ID | Field | Test Data | Purpose |
-|---|---|---|---|
-| PIM-DATA-005 | Employee First Name | QA Test | Example test value |
-| PIM-DATA-006 | Employee Middle Name | Demo | Example test value |
-| PIM-DATA-007 | Employee Last Name | User | Example test value |
-| PIM-DATA-008 | Employee ID | Unique test ID | Verify Employee ID input |
-| PIM-DATA-009 | Profile Picture | Valid JPG/PNG image under 1 MB | Verify upload restrictions |
-
-Note: These are proposed values only. Do not save a new employee record without an approved, controlled test plan.
-
-## 5. Leave Test Data
-
-### 5.1 Leave List
-
-| Data ID | Field | Test Data | Purpose |
-|---|---|---|---|
-| LEAVE-DATA-001 | From Date | Valid date | Verify date filtering |
-| LEAVE-DATA-002 | To Date | Valid date after From Date | Verify date filtering |
-| LEAVE-DATA-003 | Leave Status | Pending Approval | Verify status filtering |
-| LEAVE-DATA-004 | Leave Type | Available demo leave type | Verify Leave Type filtering |
-| LEAVE-DATA-005 | Employee Name | Existing demo employee | Verify employee filtering |
-
-### 5.2 Assign Leave
-
-| Data ID | Field | Test Data | Purpose |
-|---|---|---|---|
-| LEAVE-DATA-006 | Employee Name | Existing demo employee | Verify employee selection |
-| LEAVE-DATA-007 | Leave Type | Available demo leave type | Verify Leave Type selection |
-| LEAVE-DATA-008 | From Date | Valid future date | Verify date field |
-| LEAVE-DATA-009 | To Date | Valid date after From Date | Verify date field |
-| LEAVE-DATA-010 | Comments | QA test comment | Verify comments input |
-
-Note: Assign Leave data is for planning and form inspection only. Do not submit an assignment or modify leave balances during this initial testing phase.
-
-## 6. Negative Test Data
-
-| Data ID | Module | Test Data | Purpose |
-|---|---|---|---|
-| NEG-DATA-001 | Admin | Non-existing username | Verify no matching user results |
-| NEG-DATA-002 | PIM | Non-existing Employee ID | Verify no matching employee results |
-| NEG-DATA-003 | PIM | Non-existing employee name | Verify no matching employee results |
-| NEG-DATA-004 | Leave | Invalid date range | Verify date validation, where safe to test |
-| NEG-DATA-005 | Leave | Empty required fields | Verify required field validation without submitting changes |
-
-## 7. Test Data Management
-
-- Use only publicly available demo data or clearly identified test values.
-- Do not use real employee personal information.
-- Do not modify existing employee records.
-- Do not change system configuration.
-- Do not assign leave or alter leave balances without an approved test plan.
-- Verify that test data remains available before executing each test case.
-- Record any unavailable or changed test data in the execution results.
-
-## 8. Document Status
-
-**Current Status:** Test data prepared – execution pending.
-
-Test data will be updated when additional requirements or execution needs are identified.
+Specific usernames, employee names, employee IDs, and date ranges will be selected and recorded during actual test execution.
