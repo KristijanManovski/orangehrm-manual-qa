@@ -1,75 +1,106 @@
-# Test Environment
 
-## 1. Environment Overview
+# Test Environment – OrangeHRM
 
-Testing is performed against the publicly available OrangeHRM demo application.
+## 1. Overview
 
-**Application URL:** https://opensource-demo.orangehrmlive.com/
+This document describes the test environment used for manual testing of the OrangeHRM Open Source demo application.
 
-The environment is intended for demonstration and testing purposes. It is not a production environment controlled by this project.
+It defines the application details, access information, browser environment, tools, and environment limitations.
 
-## 2. Test Environment Details
+## 2. Application Under Test
 
-| Component | Configuration |
+| Field | Details |
 |---|---|
-| Application | OrangeHRM |
-| Environment | Public Demo |
-| Testing Type | Manual QA |
-| Browser | Google Chrome |
+| Application | OrangeHRM Open Source Demo |
+| Application URL | https://opensource-demo.orangehrmlive.com/ |
+| Observed Application Version | 5.9.1 |
+| Application Type | Web-based HR Management System |
+| Testing Type | Manual Functional Testing |
+| Selected Modules | Admin, PIM, Leave |
+
+## 3. Test Environment Details
+
+| Component | Details |
+|---|---|
 | Operating System | Windows |
-| Test Documentation | Markdown |
-| Evidence | Screenshots |
-| Test Management | GitHub repository |
+| Device | Desktop Computer |
+| Browser | Google Chrome |
+| Browser Version | To be recorded before execution |
+| Internet Connection | Required |
+| Test Environment | Public OrangeHRM Demo |
 
-## 3. Application Access
+The exact browser version and execution date will be recorded when test execution begins.
 
-The application is accessed through its public demo URL.
+## 4. Testing Tools
 
-Testing will use only the access method and permissions provided by the demo environment.
+| Tool | Purpose |
+|---|---|
+| Google Chrome | Accessing and testing the web application |
+| GitHub | Storing and managing test documentation |
+| Markdown | Creating test cases and test reports |
+| Screenshot Tool | Capturing testing evidence |
 
-No production systems or real employee records are used as part of this project.
+## 5. Application Access
 
-## 4. Browser Testing
+The application is accessed through the public OrangeHRM demo URL:
 
-Google Chrome is the primary browser for test execution.
+https://opensource-demo.orangehrmlive.com/
 
-The browser will be used to:
-- Access the application.
-- Execute manual test cases.
-- Verify page behavior and navigation.
-- Inspect visible validation messages.
-- Capture screenshots as test evidence.
+Testing will be performed using the available demo access and permissions.
 
-## 5. Test Data
+Access availability may change depending on the public demo environment.
 
-Test data will be limited to information suitable for a public demonstration environment.
+## 6. Supported Test Areas
 
-Where data entry is permitted, non-sensitive sample values will be used.
+The following modules are included in the test environment review:
 
-Existing demo records will not be treated as data created by this project.
+- Admin
+- PIM (Personnel Information Management)
+- Leave
 
-## 6. Environment Limitations
+Testing will focus on the functionality documented in the test scenarios and detailed test cases.
 
-The public demo environment may have the following limitations:
+## 7. Environment Limitations
 
-- Some features may not be accessible.
-- User permissions may restrict certain actions.
-- Demo data may be reset or changed.
-- Application availability may vary.
-- Changes may affect other demo users.
+The following limitations may affect test execution:
 
-Any feature that cannot be tested will be documented as blocked or out of scope, as appropriate.
+- The public demo environment may be reset.
+- Existing records may be modified by other users.
+- Application availability may change.
+- User permissions may restrict access to certain features.
+- Search results may differ between test sessions.
+- Some operations may affect shared demo data.
 
-## 7. Environment Verification
+Any environment-related issue that prevents execution will be documented as Blocked where appropriate.
 
-Before test execution, the following checks will be performed:
+## 8. Data and Configuration Safety
 
-- Confirm that the application URL is accessible.
-- Confirm that the login page loads.
-- Confirm that the selected browser can display the application.
-- Verify that the available demo access method works.
+To avoid unintended changes to the shared demo environment:
 
-## 8. Document Status
+- Existing records will be used whenever possible.
+- Existing employee records will not be edited or deleted.
+- New employee records will not be created during form inspection.
+- Leave assignments will not be submitted during form inspection.
+- Shared configuration settings will not be modified.
+- Destructive actions will be avoided.
+- Screenshots will not expose sensitive information.
 
-**Status:** Initial test environment documentation  
-**Project:** OrangeHRM Manual QA Testing
+## 9. Execution Environment Record
+
+The following information will be completed during actual test execution.
+
+| Field | Value |
+|---|---|
+| Execution Date | Pending |
+| Operating System | Windows |
+| Browser | Google Chrome |
+| Browser Version | Pending |
+| Application Version | 5.9.1 (observed during initial review) |
+| Tester | Project Author |
+| Execution Status | Not Started |
+
+## 10. Current Status
+
+The test environment has been identified and documented.
+
+Final browser version and execution details will be recorded before the first test execution.
