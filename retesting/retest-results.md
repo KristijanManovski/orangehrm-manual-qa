@@ -1,57 +1,21 @@
 
-# Retesting Results – OrangeHRM
+# Retest Results – OrangeHRM
 
-## 1. Document Information
+## 1. Overview
 
-| Field | Details |
-|---|---|
-| Project | OrangeHRM Manual QA Testing |
-| Application | OrangeHRM Open Source Demo |
-| Version | OrangeHRM OS 5.9.1 |
-| Testing Type | Defect Retesting |
-| Status | Pending |
+This document records the results of retesting activities performed for confirmed defects identified during OrangeHRM manual testing.
 
-## 2. Purpose
+Retesting is performed to verify whether a previously reported defect has been resolved.
 
-This document records the results of retesting defects reported during manual testing.
+## 2. Retest Execution Results
 
-Retesting is performed to verify whether a previously reported defect has been resolved after a fix becomes available.
-
-## 3. Retesting Process
-
-1. Identify a defect marked as Fixed or Ready for Retest.
-2. Review the original defect report.
-3. Reproduce the original steps.
-4. Verify the previously failing functionality.
-5. Compare the actual result with the expected result.
-6. Record the retest outcome.
-7. Update the defect status.
-
-## 4. Retesting Results
+No retesting has been performed yet because no confirmed defects are currently available.
 
 | Retest ID | Defect ID | Module | Expected Result | Actual Result | Status |
 |---|---|---|---|---|---|
-| RET-001 | Not assigned | Not assigned | Pending confirmed defect | Not executed | Not Run |
+| No records | - | - | - | - | Not Started |
 
-## 5. Retest Status Definitions
-
-| Status | Description |
-|---|---|
-| Pass | The reported defect is no longer reproducible. |
-| Fail | The reported defect still exists. |
-| Blocked | Retesting cannot be completed. |
-| Not Run | Retesting has not started. |
-
-## 6. Retesting Notes
-
-- Retest only confirmed defects.
-- Use the original defect reproduction steps.
-- Record actual results accurately.
-- Attach screenshots where applicable.
-- Reopen the defect if the original issue still exists.
-- Do not mark a defect as Closed without successful verification.
-
-## 7. Current Retesting Summary
+## 3. Retest Summary
 
 | Metric | Count |
 |---|---:|
@@ -61,10 +25,22 @@ Retesting is performed to verify whether a previously reported defect has been r
 | Blocked | 0 |
 | Not Run | 0 |
 
-**Current Status:** No confirmed defects available for retesting.
+## 4. Retest Status Definitions
 
-## 8. Document Status
+- **PASS:** The defect is no longer reproducible and the expected behavior is observed.
+- **FAIL:** The defect is still reproducible.
+- **BLOCKED:** Retesting cannot be completed because of an external issue or dependency.
+- **NOT RUN:** A retest has been planned but has not yet been executed.
 
-This document is prepared for future retesting activities.
+## 5. Notes
 
-Actual retest results will be recorded after confirmed defects have been fixed and made available for verification.
+- Retesting will be performed only after a defect has been confirmed and documented.
+- Each retest will reference its original Defect ID.
+- Actual results and supporting evidence will be recorded.
+- No retest results will be reported before execution.
+
+## 6. Current Status
+
+Retesting is pending.
+
+No confirmed defects are currently available for retesting.
