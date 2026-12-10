@@ -1,34 +1,15 @@
 
-# Test Cases – OrangeHRM
+# OrangeHRM – Manual Test Cases
 
-## 1. Document Information
+## Overview
 
-| Field | Details |
-|---|---|
-| Project | OrangeHRM Manual QA Testing |
-| Application | OrangeHRM Open Source Demo |
-| Version | OrangeHRM OS 5.9.1 |
-| Testing Type | Manual Functional Testing |
-| Document Status | Prepared – Execution Pending |
+This document contains detailed manual test cases for the Admin, PIM, and Leave modules of the OrangeHRM Open Source demo application.
 
-## 2. Test Case Structure
-
-Each test case includes:
-- Test Case ID
-- Test Case Title
-- Module
-- Priority
-- Preconditions
-- Test Steps
-- Expected Result
-- Actual Result
-- Status
-
-Actual results and execution status will be completed during test execution.
+All test cases are prepared for manual execution. Actual results and statuses will be updated only after the tests have been performed.
 
 ---
 
-# 3. Admin Module
+# 1. Admin Module
 
 ## TC-ADM-001 – Verify System Users Page
 
@@ -39,84 +20,21 @@ Actual results and execution status will be completed during test execution.
 | Preconditions | User is logged in and has access to Admin. |
 
 **Test Steps:**
-1. Open the Admin module.
-2. Select User Management.
-3. Observe the System Users page.
-4. Review the displayed table columns.
+1. Open the Admin module from the main navigation.
+2. Open User Management.
+3. Verify that the System Users page is displayed.
+4. Review the available search fields.
+5. Review the user table headers.
+6. Check whether the Add button is displayed.
 
 **Expected Result:**
-- System Users page is displayed.
-- User records are displayed in the table.
-- Username, User Role, Employee Name, Status and Actions columns are visible.
+- The System Users page loads successfully.
+- Username, User Role, Employee Name, and Status search fields are displayed.
+- The table contains Username, User Role, Employee Name, Status, and Actions columns.
+- The Add button is visible.
+- Existing user records are displayed when available.
 
-**Actual Result:** Not executed.
-
-**Status:** Not Run.
-
-## TC-ADM-002 – Verify User Search by Username
-
-| Field | Details |
-|---|---|
-| Module | Admin – User Management |
-| Priority | High |
-| Preconditions | User is logged in and User Management is accessible. |
-
-**Test Steps:**
-1. Open Admin → User Management.
-2. Enter an existing username in the Username field.
-3. Click Search.
-4. Review the results.
-
-**Expected Result:**
-- Search is performed using the entered username.
-- Matching user records are displayed.
-- Unrelated records are not displayed.
-
-**Actual Result:** Not executed.
-
-**Status:** Not Run.
-
-## TC-ADM-003 – Verify User Role Filter
-
-| Field | Details |
-|---|---|
-| Module | Admin – User Management |
-| Priority | Medium |
-| Preconditions | User Management page is accessible. |
-
-**Test Steps:**
-1. Open Admin → User Management.
-2. Select an available User Role.
-3. Click Search.
-4. Review the displayed records.
-
-**Expected Result:**
-- The selected role is applied as a filter.
-- Displayed records match the selected role.
-
-**Actual Result:** Not executed.
-
-**Status:** Not Run.
-
-## TC-ADM-004 – Verify Nationalities List
-
-| Field | Details |
-|---|---|
-| Module | Admin – Nationalities |
-| Priority | Low |
-| Preconditions | User is logged in and has access to Admin. |
-
-**Test Steps:**
-1. Open Admin.
-2. Select Nationalities.
-3. Review the nationality records.
-4. Navigate to another page using pagination.
-5. Return to the first page.
-
-**Expected Result:**
-- Nationalities page is displayed.
-- Available records are displayed.
-- Pagination allows navigation between result pages.
+**Test Data:** Not required.
 
 **Actual Result:** Not executed.
 
@@ -124,9 +42,95 @@ Actual results and execution status will be completed during test execution.
 
 ---
 
-# 4. PIM Module
+## TC-ADM-002 – Verify User Search by Username
 
-## TC-PIM-001 – Verify Employee List
+| Field | Details |
+|---|---|
+| Module | Admin – User Management |
+| Priority | High |
+| Preconditions | User is logged in and the System Users page is accessible. |
+
+**Test Steps:**
+1. Open Admin.
+2. Open User Management.
+3. Enter an existing username in the Username field.
+4. Click Search.
+5. Review the returned records.
+
+**Expected Result:**
+- Search is performed using the entered username.
+- The returned record matches the entered username.
+- No unrelated records are displayed.
+
+**Test Data:** Existing username selected from the available demo records during execution.
+
+**Actual Result:** Not executed.
+
+**Status:** Not Run.
+
+---
+
+## TC-ADM-003 – Verify User Role Filter
+
+| Field | Details |
+|---|---|
+| Module | Admin – User Management |
+| Priority | Medium |
+| Preconditions | User is logged in and the System Users page is accessible. |
+
+**Test Steps:**
+1. Open Admin.
+2. Open User Management.
+3. Open the User Role dropdown.
+4. Select an available role.
+5. Click Search.
+6. Review the returned records.
+
+**Expected Result:**
+- The selected role is applied as a search filter.
+- Returned records match the selected role.
+- Records with a different role are not displayed.
+
+**Test Data:** Available User Role option, such as Admin or ESS.
+
+**Actual Result:** Not executed.
+
+**Status:** Not Run.
+
+---
+
+## TC-ADM-004 – Verify Nationalities List
+
+| Field | Details |
+|---|---|
+| Module | Admin – Nationalities |
+| Priority | Medium |
+| Preconditions | User is logged in and has access to Admin. |
+
+**Test Steps:**
+1. Open Admin.
+2. Open Nationalities.
+3. Verify that the Nationalities page is displayed.
+4. Review the table headers.
+5. Review the available pagination controls.
+
+**Expected Result:**
+- The Nationalities page loads successfully.
+- Nationality and Actions columns are displayed.
+- Available nationality records are displayed.
+- Pagination controls are available when multiple pages exist.
+
+**Test Data:** Not required.
+
+**Actual Result:** Not executed.
+
+**Status:** Not Run.
+
+---
+
+# 2. PIM Module
+
+## TC-PIM-001 – Verify Employee List Page
 
 | Field | Details |
 |---|---|
@@ -136,18 +140,25 @@ Actual results and execution status will be completed during test execution.
 
 **Test Steps:**
 1. Open PIM.
-2. Select Employee List.
-3. Review the Employee Information page.
-4. Observe the employee table and available search fields.
+2. Open Employee List.
+3. Verify that the Employee Information page is displayed.
+4. Review the available search fields.
+5. Review the employee table headers.
+6. Check whether the Add button is displayed.
 
 **Expected Result:**
-- Employee List page is displayed.
-- Employee records are displayed.
-- Search fields and employee table columns are visible.
+- The Employee Information page loads successfully.
+- Employee Name, Employee ID, Employment Status, Include, Supervisor Name, Job Title, and Sub Unit search fields are displayed.
+- The employee table contains ID, First (& Middle) Name, Last Name, Job Title, Employment Status, Sub Unit, Supervisor, and Actions columns.
+- The Add button is visible.
+
+**Test Data:** Not required.
 
 **Actual Result:** Not executed.
 
 **Status:** Not Run.
+
+---
 
 ## TC-PIM-002 – Verify Employee Search by Name
 
@@ -155,22 +166,28 @@ Actual results and execution status will be completed during test execution.
 |---|---|
 | Module | PIM – Employee List |
 | Priority | High |
-| Preconditions | Employee List page is accessible. |
+| Preconditions | User is logged in and the Employee List page is accessible. |
 
 **Test Steps:**
-1. Open PIM → Employee List.
-2. Enter an existing employee name in Employee Name.
-3. Select the matching suggestion if autocomplete appears.
-4. Click Search.
-5. Review the results.
+1. Open PIM.
+2. Open Employee List.
+3. Enter an existing employee name in the Employee Name field.
+4. Select the matching suggestion if autocomplete is displayed.
+5. Click Search.
+6. Review the returned records.
 
 **Expected Result:**
-- Search is performed using the selected employee.
-- Matching employee records are displayed.
+- Search is performed using the selected employee name.
+- Returned records match the selected employee.
+- Unrelated records are not displayed.
+
+**Test Data:** Existing employee name selected from available demo records during execution.
 
 **Actual Result:** Not executed.
 
 **Status:** Not Run.
+
+---
 
 ## TC-PIM-003 – Verify Employee Search by Employee ID
 
@@ -178,21 +195,27 @@ Actual results and execution status will be completed during test execution.
 |---|---|
 | Module | PIM – Employee List |
 | Priority | High |
-| Preconditions | Employee List page is accessible and a valid Employee ID is available. |
+| Preconditions | User is logged in and the Employee List page is accessible. |
 
 **Test Steps:**
-1. Open PIM → Employee List.
-2. Enter an existing Employee ID.
-3. Click Search.
-4. Review the results.
+1. Open PIM.
+2. Open Employee List.
+3. Enter an existing Employee ID in the Employee ID field.
+4. Click Search.
+5. Review the returned records.
 
 **Expected Result:**
-- The employee matching the entered ID is displayed.
+- Search is performed using the entered Employee ID.
+- The returned employee record matches the entered ID.
 - Unrelated employee records are not displayed.
+
+**Test Data:** Existing Employee ID selected from available demo records during execution.
 
 **Actual Result:** Not executed.
 
 **Status:** Not Run.
+
+---
 
 ## TC-PIM-004 – Verify Employee Search Reset
 
@@ -200,22 +223,28 @@ Actual results and execution status will be completed during test execution.
 |---|---|
 | Module | PIM – Employee List |
 | Priority | Medium |
-| Preconditions | Employee List page is accessible. |
+| Preconditions | User is logged in and the Employee List page is accessible. |
 
 **Test Steps:**
-1. Open PIM → Employee List.
-2. Enter a value in Employee ID.
-3. Select an available Employment Status.
-4. Click Reset.
-5. Review the search fields.
+1. Open PIM.
+2. Open Employee List.
+3. Enter a value in the Employee ID field.
+4. Enter a value in another available search field.
+5. Click Reset.
+6. Review the search fields.
 
 **Expected Result:**
-- Search fields are cleared or returned to their default values.
-- Previous search criteria are removed.
+- Search field values are cleared.
+- Default search field values are restored.
+- No previous search criteria remain applied.
+
+**Test Data:** Any valid search values from the available demo records.
 
 **Actual Result:** Not executed.
 
 **Status:** Not Run.
+
+---
 
 ## TC-PIM-005 – Verify Add Employee Form
 
@@ -223,27 +252,33 @@ Actual results and execution status will be completed during test execution.
 |---|---|
 | Module | PIM – Add Employee |
 | Priority | High |
-| Preconditions | User is logged in and Add Employee is accessible. |
+| Preconditions | User is logged in and has access to PIM. |
 
 **Test Steps:**
 1. Open PIM.
-2. Select Add Employee.
-3. Review the Employee Full Name fields.
-4. Review the Employee ID field.
-5. Review the Create Login Details option.
-6. Review the profile picture upload information.
-7. Select Cancel without saving.
+2. Open Add Employee.
+3. Verify that the Add Employee form is displayed.
+4. Review the employee name fields.
+5. Review the Employee ID field.
+6. Check the Create Login Details option.
+7. Review the profile picture upload control.
+8. Verify the Save and Cancel buttons.
 
 **Expected Result:**
-- Add Employee form is displayed.
-- Employee Full Name and Employee ID fields are available.
+- The Add Employee form loads successfully.
+- Employee name fields and Employee ID are displayed.
 - Create Login Details option is available.
-- Profile picture restrictions are displayed.
-- Cancel returns the user without creating a new employee.
+- Profile picture upload control is displayed.
+- Save and Cancel buttons are visible.
+- No employee record is created during this verification.
+
+**Test Data:** Not required.
 
 **Actual Result:** Not executed.
 
 **Status:** Not Run.
+
+---
 
 ## TC-PIM-006 – Verify Employee Reports Page
 
@@ -251,18 +286,23 @@ Actual results and execution status will be completed during test execution.
 |---|---|
 | Module | PIM – Reports |
 | Priority | Medium |
-| Preconditions | User is logged in and PIM Reports is accessible. |
+| Preconditions | User is logged in and has access to PIM. |
 
 **Test Steps:**
 1. Open PIM.
-2. Select Reports.
-3. Review the available reports.
-4. Observe the Report Name search field.
+2. Open Reports.
+3. Verify that the Employee Reports page is displayed.
+4. Review the Report Name search field.
+5. Review the available report records.
+6. Check whether the Add button is displayed.
 
 **Expected Result:**
-- Employee Reports page is displayed.
-- Available reports are listed.
-- Report Name search field and Add option are visible.
+- The Employee Reports page loads successfully.
+- Report Name search field is displayed.
+- Available report records are displayed.
+- The Add button is visible.
+
+**Test Data:** Not required.
 
 **Actual Result:** Not executed.
 
@@ -270,7 +310,7 @@ Actual results and execution status will be completed during test execution.
 
 ---
 
-# 5. Leave Module
+# 3. Leave Module
 
 ## TC-LEAVE-001 – Verify Leave List Page
 
@@ -278,137 +318,24 @@ Actual results and execution status will be completed during test execution.
 |---|---|
 | Module | Leave – Leave List |
 | Priority | High |
-| Preconditions | User is logged in and Leave List is accessible. |
+| Preconditions | User is logged in and has access to Leave. |
 
 **Test Steps:**
 1. Open Leave.
-2. Select Leave List.
-3. Review the available search fields.
-4. Review the result table columns.
+2. Open Leave List.
+3. Verify that the Leave List page is displayed.
+4. Review the available search and filter fields.
+5. Review the table headers.
+6. Check the available search actions.
 
 **Expected Result:**
-- Leave List page is displayed.
-- Date, status, Leave Type and Employee Name filters are available.
-- The result table displays its expected columns.
+- The Leave List page loads successfully.
+- From Date and To Date fields are displayed.
+- Leave Status, Leave Type, Employee Name, Sub Unit, and Include Past Employees filters are available.
+- The table contains Date, Employee Name, Leave Type, Leave Balance (Days), Number of Days, Status, Comments, and Actions columns.
+- Reset and Search buttons are visible.
 
-**Actual Result:** Not executed.
-
-**Status:** Not Run.
-
-## TC-LEAVE-002 – Verify Leave List Date Filters
-
-| Field | Details |
-|---|---|
-| Module | Leave – Leave List |
-| Priority | High |
-| Preconditions | Leave List page is accessible. |
-
-**Test Steps:**
-1. Open Leave → Leave List.
-2. Enter a valid From Date.
-3. Enter a valid To Date.
-4. Click Search.
-5. Review the results.
-
-**Expected Result:**
-- Search is performed using the selected date range.
-- Displayed leave records match the selected date range.
-
-**Actual Result:** Not executed.
-
-**Status:** Not Run.
-
-## TC-LEAVE-003 – Verify Leave Status Filter
-
-| Field | Details |
-|---|---|
-| Module | Leave – Leave List |
-| Priority | High |
-| Preconditions | Leave List page is accessible. |
-
-**Test Steps:**
-1. Open Leave → Leave List.
-2. Select an available Leave Status.
-3. Click Search.
-4. Review the results.
-
-**Expected Result:**
-- The selected status is applied as a filter.
-- Displayed records match the selected status.
-
-**Actual Result:** Not executed.
-
-**Status:** Not Run.
-
-## TC-LEAVE-004 – Verify Assign Leave Form
-
-| Field | Details |
-|---|---|
-| Module | Leave – Assign Leave |
-| Priority | High |
-| Preconditions | User is logged in and Assign Leave is accessible. |
-
-**Test Steps:**
-1. Open Leave.
-2. Select Assign Leave.
-3. Review the Employee Name field.
-4. Review the Leave Type dropdown.
-5. Review the Leave Balance.
-6. Review From Date and To Date fields.
-7. Review the Comments field.
-8. Do not click Assign.
-
-**Expected Result:**
-- Assign Leave form is displayed.
-- Employee Name and Leave Type fields are available.
-- Leave Balance is displayed.
-- From Date, To Date and Comments fields are available.
-- Assign button is displayed.
-
-**Actual Result:** Not executed.
-
-**Status:** Not Run.
-
-## TC-LEAVE-005 – Verify Leave Configuration Options
-
-| Field | Details |
-|---|---|
-| Module | Leave – Configure |
-| Priority | Medium |
-| Preconditions | User is logged in and Leave configuration is accessible. |
-
-**Test Steps:**
-1. Open Leave.
-2. Expand Configure.
-3. Review Leave Period.
-4. Review Leave Types.
-5. Review Work Week.
-6. Review Holidays.
-
-**Expected Result:**
-- All four configuration options are displayed.
-- Each option can be accessed by an authorized user.
-
-**Actual Result:** Not executed.
-
-**Status:** Not Run.
-
-## TC-LEAVE-006 – Verify Leave Reports Options
-
-| Field | Details |
-|---|---|
-| Module | Leave – Reports |
-| Priority | Medium |
-| Preconditions | User is logged in and Leave Reports is accessible. |
-
-**Test Steps:**
-1. Open Leave.
-2. Expand Reports.
-3. Review the available report options.
-
-**Expected Result:**
-- Leave Entitlements and Usage Report is displayed.
-- My Leave Entitlements and Usage Report is displayed.
+**Test Data:** Not required.
 
 **Actual Result:** Not executed.
 
@@ -416,16 +343,169 @@ Actual results and execution status will be completed during test execution.
 
 ---
 
-# 6. Execution Summary
+## TC-LEAVE-002 – Verify Leave List Date Filters
 
-| Metric | Value |
+| Field | Details |
 |---|---|
-| Total Detailed Test Cases | 16 |
-| Passed | 0 |
-| Failed | 0 |
-| Blocked | 0 |
-| Not Run | 16 |
+| Module | Leave – Leave List |
+| Priority | Medium |
+| Preconditions | User is logged in and the Leave List page is accessible. |
 
-**Execution Status:** Pending.
+**Test Steps:**
+1. Open Leave.
+2. Open Leave List.
+3. Enter a valid From Date.
+4. Enter a valid To Date later than or equal to the From Date.
+5. Click Search.
+6. Review the returned records.
 
-No test results or defects have been confirmed yet. All test cases will be executed and updated during the testing phase.
+**Expected Result:**
+- The date filter is applied.
+- Returned leave records fall within the selected date range.
+- No records outside the selected range are displayed.
+
+**Test Data:** A valid date range selected during execution.
+
+**Actual Result:** Not executed.
+
+**Status:** Not Run.
+
+---
+
+## TC-LEAVE-003 – Verify Leave Status Filter
+
+| Field | Details |
+|---|---|
+| Module | Leave – Leave List |
+| Priority | Medium |
+| Preconditions | User is logged in and the Leave List page is accessible. |
+
+**Test Steps:**
+1. Open Leave.
+2. Open Leave List.
+3. Open the Show Leave with Status dropdown.
+4. Select Pending Approval.
+5. Click Search.
+6. Review the returned records.
+
+**Expected Result:**
+- The selected status filter is applied.
+- Returned records match Pending Approval.
+- Records with other statuses are not displayed.
+
+**Test Data:** Pending Approval.
+
+**Actual Result:** Not executed.
+
+**Status:** Not Run.
+
+---
+
+## TC-LEAVE-004 – Verify Assign Leave Form
+
+| Field | Details |
+|---|---|
+| Module | Leave – Assign Leave |
+| Priority | High |
+| Preconditions | User is logged in and has access to Leave. |
+
+**Test Steps:**
+1. Open Leave.
+2. Open Assign Leave.
+3. Verify that the Assign Leave form is displayed.
+4. Review the Employee Name field.
+5. Review the Leave Type dropdown.
+6. Review the Leave Balance information.
+7. Review the From Date and To Date fields.
+8. Review the Comments field.
+9. Verify that the Assign button is displayed.
+
+**Expected Result:**
+- The Assign Leave form loads successfully.
+- Employee Name field is displayed.
+- Leave Type dropdown is available.
+- Leave Balance information is displayed.
+- From Date, To Date, and Comments fields are displayed.
+- Assign button is visible.
+- No leave assignment is submitted during this verification.
+
+**Test Data:** Not required.
+
+**Actual Result:** Not executed.
+
+**Status:** Not Run.
+
+---
+
+## TC-LEAVE-005 – Verify Leave Configuration Options
+
+| Field | Details |
+|---|---|
+| Module | Leave – Configure |
+| Priority | Medium |
+| Preconditions | User is logged in and has access to Leave. |
+
+**Test Steps:**
+1. Open Leave.
+2. Open Configure.
+3. Review the available configuration options.
+4. Verify that Leave Period is available.
+5. Verify that Leave Types is available.
+6. Verify that Work Week is available.
+7. Verify that Holidays is available.
+
+**Expected Result:**
+- Leave configuration options are accessible.
+- Leave Period, Leave Types, Work Week, and Holidays are displayed.
+- No configuration settings are modified.
+
+**Test Data:** Not required.
+
+**Actual Result:** Not executed.
+
+**Status:** Not Run.
+
+---
+
+## TC-LEAVE-006 – Verify Leave Reports Options
+
+| Field | Details |
+|---|---|
+| Module | Leave – Reports |
+| Priority | Medium |
+| Preconditions | User is logged in and has access to Leave. |
+
+**Test Steps:**
+1. Open Leave.
+2. Open Reports.
+3. Review the available report options.
+4. Verify that Leave Entitlements and Usage Report is displayed.
+5. Verify that My Leave Entitlements and Usage Report is displayed.
+
+**Expected Result:**
+- Leave Reports options are accessible.
+- Both documented report options are displayed.
+- No report data is modified.
+
+**Test Data:** Not required.
+
+**Actual Result:** Not executed.
+
+**Status:** Not Run.
+
+---
+
+# 4. Test Case Summary
+
+| Module | Test Cases |
+|---|---:|
+| Admin | 4 |
+| PIM | 6 |
+| Leave | 6 |
+| **Total** | **16** |
+
+## Execution Status
+
+All 16 test cases are currently marked as Not Run.
+
+Execution results will be updated after the corresponding tests are performed in the OrangeHRM demo application.
