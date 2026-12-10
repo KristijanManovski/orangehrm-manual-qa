@@ -189,7 +189,41 @@ Only functionality confirmed as available during the initial application review 
 | LEAVE-TS-023 | Verify that Work Week configuration is accessible. | Low |
 | LEAVE-TS-024 | Verify that Holidays configuration is accessible. | Low |
 
-## 6. Test Execution Notes
+## 6. Test Case Coverage
+
+The following table maps the detailed test cases to their corresponding high-level test scenarios.
+
+| Test Case ID | Covered Scenario ID |
+|---|---|
+| TC-ADM-001 | ADM-TS-001 |
+| TC-ADM-002 | ADM-TS-002 |
+| TC-ADM-003 | ADM-TS-003 |
+| TC-ADM-004 | ADM-TS-019 |
+| TC-PIM-001 | PIM-TS-001 |
+| TC-PIM-002 | PIM-TS-002 |
+| TC-PIM-003 | PIM-TS-003 |
+| TC-PIM-004 | PIM-TS-007 |
+| TC-PIM-005 | PIM-TS-009 |
+| TC-PIM-006 | PIM-TS-020 |
+| TC-LEAVE-001 | LEAVE-TS-001, LEAVE-TS-008 |
+| TC-LEAVE-002 | LEAVE-TS-002 |
+| TC-LEAVE-003 | LEAVE-TS-003 |
+| TC-LEAVE-004 | LEAVE-TS-009 |
+| TC-LEAVE-005 | LEAVE-TS-021, LEAVE-TS-022, LEAVE-TS-023, LEAVE-TS-024 |
+| TC-LEAVE-006 | LEAVE-TS-019, LEAVE-TS-020 |
+
+### Coverage Summary
+
+| Module | Total Scenarios | Detailed Test Cases |
+|---|---:|---:|
+| Admin | 33 | 4 |
+| PIM | 22 | 6 |
+| Leave | 24 | 6 |
+| **Total** | **79** | **16** |
+
+**Note:** The remaining high-level scenarios are not yet covered by detailed test cases. They are documented as potential future test coverage and must not be considered executed.
+
+## 7. Test Execution Notes
 
 - All scenarios are prepared for manual execution.
 - Actual results will be recorded during test execution.
@@ -198,7 +232,7 @@ Only functionality confirmed as available during the initial application review 
 - Screenshots will be collected as evidence where applicable.
 - Existing employee records and system configuration will not be modified without a controlled test plan.
 
-## 7. Out of Scope
+## 8. Out of Scope
 
 The following modules are not included in the initial test scope:
 
@@ -214,7 +248,7 @@ The following modules are not included in the initial test scope:
 
 These modules may be considered for future testing.
 
-## 8. Document Status
+## 9. Document Status
 
 **Current Status:** Test scenarios prepared – execution not started.
 
