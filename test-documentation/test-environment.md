@@ -10,8 +10,8 @@
 
 ## Hardware and Software Environment
 
-- **Operating System:** Windows 11
-- **Browser:** Google Chrome
+- **Operating System:** Windows 10
+- - **Browser:** Google Chrome
 - **Browser Version:** 159.0.8154.59 (Official Build) (64-bit)
 - **Testing Device:** Desktop PC
 
