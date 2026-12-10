@@ -1,62 +1,141 @@
-# Application Overview
 
-## 1. Application Introduction
+# Application Overview – OrangeHRM
 
-OrangeHRM is a Human Resource Management (HRM) application designed to support organizations in managing employee-related information and HR processes.
+## 1. Introduction
 
-This project uses the publicly available OrangeHRM demo environment as the application under test.
+OrangeHRM is a web-based Human Resource Management System (HRMS) designed to help organizations manage employee-related processes.
 
-**Application URL:** https://opensource-demo.orangehrmlive.com/
+This project focuses on manual functional testing of the OrangeHRM Open Source demo application.
 
-## 2. Application Purpose
+## 2. Application Information
 
-The application provides functionality for managing HR-related activities, including employee information, leave administration, and user access.
-
-## 3. Main Application Areas
-
-The following application areas are planned for testing:
-
-### 3.1 Login and Authentication
-- User login
-- Required field validation
-- Invalid credential handling
-- Logout functionality
-
-### 3.2 Employee Management
-- Employee record viewing
-- Employee search
-- Employee information management
-- Form validation
-
-### 3.3 Leave Management
-- Leave-related information
-- Leave request functionality, where available
-- Leave status and search functionality, where available
-
-### 3.4 User and Role Management
-- User listing and search
-- User information management
-- Role and access permission checks, where available
-
-## 4. Application Under Test
-
-| Item | Description |
+| Field | Details |
 |---|---|
-| Application | OrangeHRM |
-| Environment | Public Demo |
-| Testing Type | Manual Testing |
-| Primary Browser | Google Chrome |
-| Documentation Format | Markdown |
+| Application Name | OrangeHRM |
+| Application Type | Web-based HR Management System |
+| Application Version | 5.9.1 (observed during initial review) |
+| Application URL | https://opensource-demo.orangehrmlive.com/ |
+| Testing Approach | Manual QA Testing |
+| Project Type | QA Portfolio Project |
 
-## 5. Testing Scope Notes
+## 3. Main Application Modules
 
-The actual testing scope will be confirmed after exploring the available demo functionality.
+The application contains several modules accessible through the main navigation menu.
 
-Only features that are accessible and testable in the public demo will be included in test execution.
+The following modules were identified during the initial application review:
 
-No defects or test results will be reported without actual verification.
+- Admin
+- PIM
+- Leave
+- Time
+- Recruitment
+- My Info
+- Performance
+- Dashboard
+- Directory
+- Maintenance
+- Claim
+- Buzz
 
-## 6. Document Status
+## 4. Project Testing Scope
 
-**Status:** Initial documentation  
-**Project:** OrangeHRM Manual QA Testing
+This project focuses on three selected modules.
+
+### 4.1 Admin
+
+The Admin module provides administrative functionality for managing system users and configuration.
+
+Areas identified for testing:
+
+- User Management
+- Job
+- Organization
+- Qualifications
+- Nationalities
+- Corporate Branding
+- Configuration
+
+### 4.2 PIM – Personnel Information Management
+
+The PIM module provides employee information management functionality.
+
+Areas identified for testing:
+
+- Employee List
+- Add Employee
+- Employee Reports
+- Configuration
+
+### 4.3 Leave
+
+The Leave module provides functionality related to employee leave management.
+
+Areas identified for testing:
+
+- Apply
+- My Leave
+- Leave List
+- Assign Leave
+- Entitlements
+- Reports
+- Configuration
+
+## 5. Out of Scope
+
+The following modules are excluded from this project's current testing scope:
+
+- Time
+- Recruitment
+- My Info
+- Performance
+- Dashboard
+- Directory
+- Maintenance
+- Claim
+- Buzz
+
+These modules may be considered in future testing activities.
+
+## 6. Testing Objectives
+
+The main objectives of this project are to:
+
+- Verify the functionality of selected application modules.
+- Validate search and filtering functionality.
+- Verify form fields and required-field validation.
+- Check navigation and page accessibility.
+- Identify and document reproducible defects.
+- Perform retesting when defects are fixed.
+- Perform regression testing on selected functionality.
+- Prepare clear and structured QA documentation.
+
+## 7. Testing Approach
+
+Testing will be performed manually using documented test scenarios and detailed test cases.
+
+The testing process will include:
+
+1. Reviewing the application and selected modules.
+2. Preparing test scenarios and test cases.
+3. Identifying suitable test data.
+4. Executing test cases.
+5. Recording actual results and execution status.
+6. Documenting defects when confirmed.
+7. Performing retesting and regression testing where applicable.
+8. Preparing the final test report.
+
+## 8. Important Testing Notes
+
+- The application is a public demo environment.
+- Existing data may change between test sessions.
+- Only actions within the defined project scope will be tested.
+- Destructive or potentially disruptive operations will be avoided.
+- No defect will be reported without sufficient evidence.
+
+## 9. Current Project Status
+
+Application review and test documentation preparation have been completed.
+
+Test execution has not started.
+
+**Current Status:** Test Planning Completed – Execution Pending.
