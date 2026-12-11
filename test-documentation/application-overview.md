@@ -7,7 +7,7 @@ OrangeHRM is a web-based Human Resource Management System (HRMS) designed to hel
 
 This portfolio project demonstrates manual QA testing activities performed on the OrangeHRM Open Source Demo application.
 
-The project focuses on functional testing, test documentation, test execution, evidence collection, and reporting.
+The project focuses on functional testing, test documentation, test execution, regression testing, evidence collection, and reporting.
 
 ## 2. Application Information
 
@@ -23,9 +23,7 @@ The project focuses on functional testing, test documentation, test execution, e
 
 ## 3. Main Application Modules
 
-The application contains several modules accessible through the main navigation menu.
-
-The following modules were identified during the initial application review:
+The following modules were identified during the application review:
 
 - Admin
 - PIM
@@ -46,9 +44,7 @@ This project focuses on three selected modules.
 
 ### 4.1 Admin
 
-The Admin module provides functionality for managing system users and administrative settings.
-
-Areas included in the project scope:
+Areas included:
 
 - User Management
 - Job
@@ -60,9 +56,7 @@ Areas included in the project scope:
 
 ### 4.2 PIM – Personnel Information Management
 
-The PIM module provides employee information management functionality.
-
-Areas included in the project scope:
+Areas included:
 
 - Employee List
 - Add Employee
@@ -71,9 +65,7 @@ Areas included in the project scope:
 
 ### 4.3 Leave
 
-The Leave module provides functionality related to employee leave management.
-
-Areas included in the project scope:
+Areas included:
 
 - Apply
 - My Leave
@@ -97,8 +89,6 @@ The following modules are excluded from the current testing project:
 - Claim
 - Buzz
 
-These modules may be considered in future testing activities.
-
 ## 6. Testing Objectives
 
 The objectives of this project are to:
@@ -111,10 +101,11 @@ The objectives of this project are to:
 - Check navigation and page accessibility.
 - Execute manual test cases and record actual results.
 - Document confirmed defects when identified.
-- Maintain clear test documentation and execution reports.
+- Perform regression testing on selected functionality.
 - Collect screenshots as supporting test evidence.
+- Maintain clear test documentation and reports.
 
-## 7. Testing Activities and Current Results
+## 7. Testing Activities and Initial Execution Results
 
 The project follows a structured manual testing workflow:
 
@@ -126,11 +117,12 @@ The project follows a structured manual testing workflow:
 6. Manual test execution.
 7. Execution result documentation.
 8. Defect tracking when applicable.
-9. Retesting and regression testing.
-10. Evidence collection.
-11. Test reporting.
+9. Retesting when confirmed defects are available.
+10. Regression testing.
+11. Evidence collection.
+12. Test reporting.
 
-The initial execution cycle covered 16 detailed test cases across Admin, PIM, and Leave.
+The initial execution cycle covered 16 detailed test cases.
 
 | Module | Total | Passed | Blocked | Failed |
 |---|---:|---:|---:|---:|
@@ -139,27 +131,29 @@ The initial execution cycle covered 16 detailed test cases across Admin, PIM, an
 | Leave | 6 | 4 | 2 | 0 |
 | **Total** | **16** | **14** | **2** | **0** |
 
-Two Leave filter test cases were blocked because matching demo records were unavailable.
+Two Leave filter test cases were blocked because the expected filtering behavior could not be fully verified with the available demo data and date field validation.
 
-## 8. Testing Notes and Limitations
+## 8. Regression Testing Results
 
-- Testing was performed against a publicly available demo application.
-- Existing demo records may change between test sessions.
-- Only behavior observed during testing is recorded as an actual result.
-- Add Employee and Assign Leave forms were inspected without submitting changes.
-- Leave configuration options were inspected without modifying settings.
-- Blocked test cases require another execution attempt when suitable demo data is available.
-- The 16 detailed test cases do not cover all 79 documented high-level scenarios.
-- Retesting and regression execution remain outstanding activities.
-- Ten supporting screenshots have been uploaded to the `evidence/` folder.
+Regression testing was performed separately using six selected test cases.
+
+| Metric | Result |
+|---|---:|
+| Total Regression Tests | 6 |
+| Passed | 5 |
+| Failed | 0 |
+| Blocked | 1 |
+| Not Run | 0 |
+
+Five regression tests passed. REG-006 remained blocked because the Leave Status filter could not be reliably verified due to date field validation behavior.
+
+Refer to `regression/regression-results.md` for details.
 
 ## 9. Test Evidence
 
-The project includes 10 screenshots documenting selected application pages and testing areas.
+The project includes 10 screenshots documenting selected application pages and testing activities.
 
-Evidence is organized in the `evidence/` directory.
-
-The screenshots cover:
+Evidence covers:
 
 - Admin user management.
 - Admin user search.
@@ -172,11 +166,23 @@ The screenshots cover:
 - Leave List page.
 - Assign Leave form.
 
-Screenshots are provided as visual documentation of the application during the testing activities. Form screenshots document the interface only and do not indicate that records were submitted.
+Screenshots are stored in the `evidence/` directory.
 
-## 10. Related Project Documentation
+Form screenshots document the interface only and do not indicate that records were submitted.
 
-Additional project documentation is available in the following files:
+## 10. Testing Notes and Limitations
+
+- Testing was performed against a publicly available demo application.
+- Existing demo records may change between test sessions.
+- Only behavior observed during testing is recorded as an actual result.
+- Add Employee and Assign Leave forms were inspected without submitting changes.
+- Leave configuration options were inspected without modifying settings.
+- Two initial Leave filter test cases were blocked.
+- One regression test remains blocked.
+- The 16 detailed test cases do not cover all 79 documented high-level scenarios.
+- No confirmed defects have been recorded.
+
+## 11. Related Project Documentation
 
 - `README.md` – Project introduction and repository structure.
 - `test-documentation/test-strategy.md` – Testing strategy and approach.
@@ -184,24 +190,26 @@ Additional project documentation is available in the following files:
 - `test-documentation/test-cases.md` – Detailed manual test cases.
 - `test-documentation/test-environment.md` – Test environment details.
 - `test-data/test-data.md` – Test data documentation.
-- `execution/test-execution-results.md` – Actual test execution results.
+- `execution/test-execution-results.md` – Initial test execution results.
 - `defects/README.md` – Defect tracking documentation.
 - `retesting/retest-results.md` – Retesting results.
 - `regression/regression-results.md` – Regression test results.
-- `evidence/README.md` – Test evidence guidelines.
+- `evidence/README.md` – Test evidence index.
 - `reports/final-test-report.md` – Final test report.
 
-## 11. Current Project Status
+## 12. Current Project Status
 
-**Status: Initial Manual Test Execution Completed – Further Testing Pending**
+**Status: Initial Execution and Regression Testing Completed with Blocked Tests**
 
 - 79 high-level test scenarios documented.
 - 16 detailed test cases executed.
-- 14 test cases passed.
-- 2 test cases blocked.
-- 0 failed test cases recorded.
-- No confirmed defects recorded.
+- 14 initial test cases passed.
+- 2 initial test cases blocked.
+- 0 failed initial test cases.
+- 6 regression tests executed.
+- 5 regression tests passed.
+- 1 regression test blocked.
 - 10 evidence screenshots uploaded.
-- Retesting and regression testing remain pending.
+- No confirmed defects recorded.
 
-The project will be extended with additional test coverage, further execution activities, and updated reporting.
+The project demonstrates a documented manual QA workflow. Additional detailed test coverage may be added in future testing activities.
