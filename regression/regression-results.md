@@ -2,55 +2,48 @@
 
 ## 1. Purpose
 
-The purpose of regression testing is to recheck selected previously tested functionality and verify that it continues to behave as expected.
+This document records the results of regression testing performed on selected OrangeHRM functionality.
 
-## 2. Regression Testing Scope
+The purpose was to verify that previously tested functionality continued to work as expected.
 
-Regression testing covers selected functionality from:
+## 2. Regression Scope
 
-- Admin
-- PIM
-- Leave
+The regression checks covered selected functionality from the Admin, PIM, and Leave modules.
 
-Testing focused on previously tested features and their expected behavior.
+A total of six regression checks were executed.
 
 ## 3. Regression Test Results
 
 | Test ID | Related Test Case | Test Description | Status |
 |---|---|---|---|
-| REG-001 | TC-ADM-001 | Verify that the System Users page loads correctly | PASS |
+| REG-001 | TC-ADM-001 | Verify that the System Users page is displayed correctly | PASS |
 | REG-002 | TC-ADM-002 | Verify that user search works correctly | PASS |
-| REG-003 | TC-PIM-001 | Verify that the Employee List page loads correctly | PASS |
+| REG-003 | TC-PIM-001 | Verify that the Employee List is displayed correctly | PASS |
 | REG-004 | TC-PIM-002 | Verify that employee search works correctly | PASS |
-| REG-005 | TC-LEAVE-001 | Verify that the Leave List page loads correctly | PASS |
+| REG-005 | TC-LEAVE-001 | Verify that the Leave List page is displayed correctly | PASS |
 | REG-006 | TC-LEAVE-003 | Verify that the Leave Status filter works correctly | BLOCKED |
 
-## 4. Test Execution Summary
+## 4. Execution Summary
 
-| Metric | Result |
+| Status | Count |
 |---|---:|
-| Total Regression Tests | 6 |
-| Passed | 5 |
-| Failed | 0 |
-| Blocked | 1 |
-| Not Run | 0 |
+| PASS | 5 |
+| BLOCKED | 1 |
+| FAIL | 0 |
+| NOT RUN | 0 |
+| **Total** | **6** |
 
 ## 5. Execution Notes
 
-- Five regression tests were executed successfully.
-- REG-006 was blocked because the Leave Status filter could not be reliably verified.
-- The date fields initially contained previously populated values.
-- Manually clearing the date fields triggered required-field validation.
-- Clicking Reset restored the previously entered date values.
-- No matching leave records were available to verify the selected status filter.
-- No confirmed defects were identified during regression testing.
+- Five regression checks were executed successfully.
+- REG-006 remained blocked because matching records for the selected Leave status were not available to reliably verify the filter.
+- The blocked result does not confirm that the filter is defective.
+- No confirmed defects were identified during this regression activity.
 
-## 6. Overall Status
+## 6. Conclusion
 
-**Completed with 1 Blocked Test**
+Five of the six selected regression checks passed.
 
-Regression testing was completed for the selected functionality.
+One check remained blocked because the required test data was unavailable.
 
-Five regression tests passed, while one Leave Status filter test remained blocked because the required conditions for reliable verification were unavailable.
-
-The blocked result does not indicate that the functionality passed or failed. Further verification is required when suitable demo data is available.
+The results represent the selected regression scope only and do not indicate complete application coverage.
