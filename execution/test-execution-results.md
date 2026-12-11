@@ -78,3 +78,15 @@ PIM module: 6 test cases passed.
 Leave module: 4 test cases passed and 2 test cases blocked.
 
 Overall: 14 of 16 test cases passed, 2 were blocked, and 0 failed.
+
+## 9. Regression Testing
+
+Regression testing was performed separately after the initial test execution.
+
+- Total regression tests: 6
+- Passed: 5
+- Failed: 0
+- Blocked: 1
+- Not Run: 0
+
+Refer to `regression/regression-results.md` for detailed regression results.
