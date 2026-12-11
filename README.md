@@ -2,70 +2,44 @@
 
 ## Project Overview
 
-This repository contains a manual QA testing project based on the OrangeHRM demo application.
+This project demonstrates practical manual QA testing of the OrangeHRM web application.
 
-The project focuses on selected functionality within three modules:
-
-- Admin
-- PIM
-- Leave
-
-The goal is to demonstrate a structured manual testing process, including test planning, scenario design, test case preparation, execution, regression testing, evidence collection, and reporting.
+The goal was to create structured test documentation, execute functional tests, record actual results, and document testing evidence using a realistic QA workflow.
 
 ## Application Under Test
 
-**Application:** OrangeHRM Demo  
-**Website:** https://opensource-demo.orangehrmlive.com/
-
-Testing was performed through the application's user interface using the available demo environment.
+- **Application:** OrangeHRM
+- **Testing Type:** Manual Testing
+- **Testing Scope:** Admin, PIM, and Leave modules
+- **Testing Approach:** Functional and regression testing
 
 ## Project Scope
 
-### Admin Module
-- System users
-- User search
-- User role filtering
-- Nationalities
+The project includes three application modules:
 
-### PIM Module
-- Employee list
-- Employee search
-- Add employee form
-- Employee reports
+| Module | Test Scenarios |
+|---|---:|
+| Admin | 33 |
+| PIM | 22 |
+| Leave | 24 |
+| **Total** | **79** |
 
-### Leave Module
-- Leave list
-- Leave filtering
-- Leave assignment form
-- Required-field validation
+## Test Execution Summary
 
-## Testing Approach
-
-The project includes the following testing activities:
-
-- Manual functional testing
-- Positive and negative testing
-- UI testing
-- Search and filter testing
-- Form validation testing
-- Regression testing
-- Test evidence collection
-- Test execution reporting
-
-Testing was performed manually. This repository does not claim automated test execution.
-
-## Project Results
-
-### Initial Test Execution
+A total of 16 detailed test cases were executed.
 
 | Result | Count |
 |---|---:|
 | PASS | 14 |
-| BLOCKED | 2 |
 | FAIL | 0 |
-| Total | 16 |
+| BLOCKED | 2 |
+| **Total** | **16** |
 
-### Regression Testing
+Two test cases were blocked because the expected behavior could not be reliably verified with the available application data and conditions.
+
+## Regression Testing
+
+Six regression checks were documented and executed.
 
 | Result | Count |
 |---|---:|
@@ -73,20 +47,35 @@ Testing was performed manually. This repository does not claim automated test ex
 | BLOCKED | 1 |
 | FAIL | 0 |
 | NOT RUN | 0 |
-| Total | 6 |
+| **Total** | **6** |
 
-### Documentation and Evidence
+## Defect Status
 
-- 79 high-level test scenarios documented.
-- 16 detailed test cases prepared and executed.
-- 10 screenshots collected as test evidence.
-- 0 confirmed defects recorded.
+No confirmed defects were identified during the documented test execution.
 
-**Coverage note:** The 16 detailed test cases represent partial execution coverage of the 79 documented scenarios. Not all documented scenarios have been executed.
+Since no confirmed defects were available, no defect retesting was performed.
 
-**Testing limitation:** Some Leave module checks were blocked because the required demo data or conditions were unavailable.
+## Test Documentation
 
-## Repository Structure
+The repository contains the following QA documentation:
+
+- Test strategy
+- Application overview
+- Test scenarios
+- Detailed test cases
+- Test execution results
+- Regression test results
+- Retest results
+- Final test report
+- Test evidence index
+
+## Test Evidence
+
+Screenshots are documented in the `evidence` folder and linked to their corresponding test cases.
+
+See [Evidence README](evidence/README.md).
+
+## Project Structure
 
 ```text
 orangehrm-manual-qa/
@@ -94,58 +83,25 @@ orangehrm-manual-qa/
 ├── test-documentation/
 │   ├── application-overview.md
 │   ├── test-strategy.md
-│   ├── test-scenarios.md
-│   ├── test-cases.md
-│   └── test-environment.md
-│
-├── test-data/
-│   └── test-data.md
+│   └── test-cases.md
 │
 ├── execution/
 │   └── test-execution-results.md
 │
-├── defects/
-│   └── README.md
+├── regression/
+│   └── regression-results.md
 │
 ├── retesting/
 │   └── retest-results.md
 │
-├── regression/
-│   └── regression-results.md
+├── reports/
+│   └── final-test-report.md
 │
 ├── evidence/
-│   ├── README.md
-│   ├── TC-ADM-001-system-users-page.png
-│   ├── TC-ADM-002-user-search.png
-│   ├── TC-ADM-003-user-role-filter.png
-│   ├── TC-ADM-004-nationalities-list.png
-│   ├── TC-PIM-001-employee-list.png
-│   ├── TC-PIM-002-employee-search.png
-│   ├── TC-PIM-005-add-employee-form.png
-│   ├── TC-PIM-006-employee-reports.png
-│   ├── TC-LEAVE-001-leave-list.png
-│   └── TC-LEAVE-004-assign-leave-form.png
+│   └── README.md
 │
-└── reports/
-    └── final-test-report.md
+└── README.md
 ```
-
-## Detailed Documentation
-
-| Document | Description |
-|---|---|
-| [Application Overview](test-documentation/application-overview.md) | Application and tested modules |
-| [Test Strategy](test-documentation/test-strategy.md) | Testing objectives, scope, and approach |
-| [Test Scenarios](test-documentation/test-scenarios.md) | 79 documented high-level scenarios |
-| [Test Cases](test-documentation/test-cases.md) | 16 detailed test cases |
-| [Test Environment](test-documentation/test-environment.md) | Environment and browser details |
-| [Test Data](test-data/test-data.md) | Data used during testing |
-| [Execution Results](execution/test-execution-results.md) | Initial test execution results |
-| [Defect Documentation](defects/README.md) | Defect reporting information |
-| [Retest Results](retesting/retest-results.md) | Retesting status |
-| [Regression Results](regression/regression-results.md) | Regression execution results |
-| [Test Evidence](evidence/README.md) | Screenshot inventory |
-| [Final Test Report](reports/final-test-report.md) | Overall testing summary |
 
 ## Key Takeaways
 
@@ -153,6 +109,13 @@ This project demonstrates practical experience with:
 
 - Creating structured test documentation.
 - Writing test scenarios and detailed test cases.
-- Executing manual tests.
+- Executing manual functional tests.
 - Validating application functionality and user input.
-- Recording
+- Recording actual results and execution status.
+- Performing regression testing.
+- Documenting blocked tests and testing limitations.
+- Organizing test evidence and reporting results.
+
+## Disclaimer
+
+This is an independent QA portfolio project created for learning and demonstration purposes. OrangeHRM is used as the application under test.
