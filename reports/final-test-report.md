@@ -20,7 +20,8 @@ The objectives of this testing project were to:
 - Check form fields and input validation.
 - Identify and document potential application defects.
 - Record test execution results.
-- Prepare test cases for future retesting and regression testing.
+- Perform retesting and regression testing.
+- Collect supporting test evidence.
 
 ## 3. Testing Scope
 
@@ -42,7 +43,7 @@ The objectives of this testing project were to:
 - Claim
 - Buzz
 
-## 4. Test Execution Summary
+## 4. Initial Test Execution Summary
 
 A total of 16 detailed test cases were executed.
 
@@ -54,7 +55,7 @@ A total of 16 detailed test cases were executed.
 | Blocked | 2 |
 | Not Run | 0 |
 
-**Execution Status:** Partial Execution Completed
+**Execution Status:** Initial Execution Completed with Blocked Tests
 
 ### Results by Module
 
@@ -67,14 +68,10 @@ A total of 16 detailed test cases were executed.
 
 ### Blocked Test Cases
 
-The following test cases were blocked because the available demo data did not provide matching leave records:
-
 - **TC-LEAVE-002 – Verify Leave List Date Filters**
 - **TC-LEAVE-003 – Verify Leave Status Filter**
 
-These test cases could not be fully verified. They were marked as BLOCKED rather than FAILED because the expected filtering behavior could not be confirmed with the available data.
-
-Refer to `execution/test-execution-results.md` for detailed execution results.
+Both tests were blocked because the expected filtering behavior could not be fully verified with the available demo data and date field validation.
 
 ## 5. Defect Summary
 
@@ -85,7 +82,7 @@ Refer to `execution/test-execution-results.md` for detailed execution results.
 | Fixed Defects | 0 |
 | Retested Defects | 0 |
 
-No confirmed defects have been recorded in the current execution results.
+No confirmed defects have been recorded in the current testing results.
 
 This does not mean that all application functionality is defect-free. Testing was limited to the documented test cases and available demo data.
 
@@ -93,40 +90,60 @@ Refer to `defects/README.md` for defect documentation.
 
 ## 6. Retesting and Regression Testing
 
-Retesting and regression testing have not yet been performed as separate testing activities.
+Retesting and regression testing were performed as separate testing activities.
 
-- Retesting results: Pending
-- Regression testing results: Pending
+### Regression Test Summary
 
-Refer to:
+| Metric | Result |
+|---|---:|
+| Total Regression Tests | 6 |
+| Passed | 5 |
+| Failed | 0 |
+| Blocked | 1 |
+| Not Run | 0 |
 
-- `retesting/retest-results.md`
-- `regression/regression-results.md`
+**Regression Status:** Completed with 1 Blocked Test
+
+REG-006 was blocked because the date fields displayed required validation when cleared, while Reset restored previously entered dates. The Leave Status filter could not be reliably verified.
+
+Refer to `regression/regression-results.md` for detailed results.
+
+Retesting results are documented in `retesting/retest-results.md`.
 
 ## 7. Test Evidence
 
-The `evidence/` folder is prepared for screenshots and supporting test evidence.
+A total of 10 screenshots were collected and added to the `evidence/` folder.
 
-Screenshots have not yet been added.
+The evidence covers selected test cases from:
 
-Evidence collection remains an outstanding project activity.
+- Admin
+- PIM
+- Leave
+
+Screenshots are named according to their related test case IDs.
+
+Refer to `evidence/README.md` for the evidence index.
 
 ## 8. Risks and Limitations
 
 - Testing was performed against the publicly available OrangeHRM demo environment.
 - Demo data and application availability may change.
 - Access to certain functionality may be restricted.
-- Two Leave test cases could not be fully verified because matching records were unavailable.
+- Two initial Leave test cases could not be fully verified.
+- One regression test remains blocked due to date field validation behavior.
 - Only 16 detailed test cases have been executed.
-- The project contains 79 high-level test scenarios, so the current execution does not represent complete coverage of all documented scenarios.
-- Retesting, regression testing, and evidence collection remain outstanding.
+- The project contains 79 high-level test scenarios, so current execution does not represent complete coverage of all documented scenarios.
 
 ## 9. Final Conclusion
 
-The initial manual testing cycle covered selected functionality in the Admin, PIM, and Leave modules.
+The manual QA project covered selected functionality in the Admin, PIM, and Leave modules.
 
-Out of 16 executed test cases, 14 passed and 2 were blocked. No failed test cases or confirmed defects were recorded during this execution.
+During initial execution, 14 of 16 test cases passed, while 2 were blocked. No failed test cases or confirmed defects were recorded.
 
-The results demonstrate successful verification of the tested functionality within the defined scope. However, the project is not considered fully completed because additional test scenario coverage, evidence collection, retesting, and regression testing remain outstanding.
+Regression testing was also performed, with 5 tests passed and 1 blocked.
 
-Further testing is recommended to improve coverage and verify the remaining functionality.
+A total of 10 screenshots were collected as supporting test evidence.
+
+The project demonstrates practical experience in test planning, test case design, manual execution, regression testing, evidence collection, and test reporting.
+
+The results reflect the tested scope and available demo environment. They do not represent complete verification of the entire OrangeHRM application.
