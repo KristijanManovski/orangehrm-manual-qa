@@ -20,19 +20,17 @@ Test cases are executed manually. Actual results and statuses are updated based 
 | Preconditions | User is logged in and has access to Admin. |
 
 **Test Steps:**
-1. Open the Admin module from the main navigation.
+1. Open the Admin module.
 2. Open User Management.
 3. Verify that the System Users page is displayed.
-4. Review the available search fields.
-5. Review the user table headers.
-6. Check whether the Add button is displayed.
+4. Review the search fields and table columns.
+5. Check whether the Add button is displayed.
 
 **Expected Result:**
-- The System Users page loads successfully.
+- System Users page loads successfully.
 - Username, User Role, Employee Name, and Status search fields are displayed.
-- The table contains Username, User Role, Employee Name, Status, and Actions columns.
-- The Add button is visible.
-- Existing user records are displayed when available.
+- Username, User Role, Employee Name, Status, and Actions table columns are displayed.
+- Add button is visible.
 
 **Test Data:** Not required.
 
@@ -59,12 +57,12 @@ Test cases are executed manually. Actual results and statuses are updated based 
 
 **Expected Result:**
 - Search is performed using the entered username.
-- The returned record matches the entered username.
+- Returned records match the entered username.
 - No unrelated records are displayed.
 
 **Test Data:** Admin.
 
-**Actual Result:** Searching for username `Admin` returned one matching user record.
+**Actual Result:** Searching for username Admin returned one matching user record.
 
 **Status:** PASS.
 
@@ -112,7 +110,7 @@ Test cases are executed manually. Actual results and statuses are updated based 
 2. Open Nationalities.
 3. Verify that the Nationalities page is displayed.
 4. Review the table headers.
-5. Review the available pagination controls.
+5. Review the pagination controls.
 
 **Expected Result:**
 - The Nationalities page loads successfully.
@@ -154,9 +152,9 @@ Test cases are executed manually. Actual results and statuses are updated based 
 
 **Test Data:** Not required.
 
-**Actual Result:** Not executed.
+**Actual Result:** The Employee Information page displayed all expected search fields and table columns. The Add button was also visible.
 
-**Status:** Not Run.
+**Status:** PASS.
 
 ---
 
@@ -172,7 +170,7 @@ Test cases are executed manually. Actual results and statuses are updated based 
 1. Open PIM.
 2. Open Employee List.
 3. Enter an existing employee name in the Employee Name field.
-4. Select the matching suggestion if autocomplete is displayed.
+4. Select the matching autocomplete suggestion.
 5. Click Search.
 6. Review the returned records.
 
@@ -181,11 +179,11 @@ Test cases are executed manually. Actual results and statuses are updated based 
 - Returned records match the selected employee.
 - Unrelated records are not displayed.
 
-**Test Data:** Existing employee name selected from available demo records during execution.
+**Test Data:** Existing employee name selected from available demo records.
 
-**Actual Result:** Not executed.
+**Actual Result:** Searching by employee name returned one matching employee record.
 
-**Status:** Not Run.
+**Status:** PASS.
 
 ---
 
@@ -209,11 +207,11 @@ Test cases are executed manually. Actual results and statuses are updated based 
 - The returned employee record matches the entered ID.
 - Unrelated employee records are not displayed.
 
-**Test Data:** Existing Employee ID selected from available demo records during execution.
+**Test Data:** Existing Employee ID from an available demo record.
 
-**Actual Result:** Not executed.
+**Actual Result:** Searching by Employee ID returned the matching employee record.
 
-**Status:** Not Run.
+**Status:** PASS.
 
 ---
 
@@ -229,20 +227,20 @@ Test cases are executed manually. Actual results and statuses are updated based 
 1. Open PIM.
 2. Open Employee List.
 3. Enter a value in the Employee ID field.
-4. Enter a value in another available search field.
+4. Enter a value in another search field.
 5. Click Reset.
-6. Review the search fields.
+6. Review the search fields and employee list.
 
 **Expected Result:**
 - Search field values are cleared.
 - Default search field values are restored.
-- No previous search criteria remain applied.
+- The employee list is displayed without the previous search criteria.
 
-**Test Data:** Any valid search values from the available demo records.
+**Test Data:** Search values from available demo records.
 
-**Actual Result:** Not executed.
+**Actual Result:** Clicking Reset cleared the search fields and restored the employee list, displaying 15 records.
 
-**Status:** Not Run.
+**Status:** PASS.
 
 ---
 
@@ -274,9 +272,9 @@ Test cases are executed manually. Actual results and statuses are updated based 
 
 **Test Data:** Not required.
 
-**Actual Result:** Not executed.
+**Actual Result:** The Add Employee form displayed all expected fields and controls, including employee name fields, Employee ID, Create Login Details, profile picture upload, Save, and Cancel.
 
-**Status:** Not Run.
+**Status:** PASS.
 
 ---
 
@@ -304,9 +302,9 @@ Test cases are executed manually. Actual results and statuses are updated based 
 
 **Test Data:** Not required.
 
-**Actual Result:** Not executed.
+**Actual Result:** The Employee Reports page displayed the Report Name search field, Reset and Search buttons, the Add button, and four report records.
 
-**Status:** Not Run.
+**Status:** PASS.
 
 ---
 
@@ -332,7 +330,7 @@ Test cases are executed manually. Actual results and statuses are updated based 
 - The Leave List page loads successfully.
 - From Date and To Date fields are displayed.
 - Leave Status, Leave Type, Employee Name, Sub Unit, and Include Past Employees filters are available.
-- The table contains Date, Employee Name, Leave Type, Leave Balance (Days), Number of Days, Status, Comments, and Actions columns.
+- The table contains Date, Employee Name, Leave Type, Leave Balance, Number of Days, Status, Comments, and Actions columns.
 - Reset and Search buttons are visible.
 
 **Test Data:** Not required.
@@ -497,15 +495,15 @@ Test cases are executed manually. Actual results and statuses are updated based 
 
 # 4. Test Case Summary
 
-| Module | Test Cases |
-|---|---:|
-| Admin | 4 |
-| PIM | 6 |
-| Leave | 6 |
-| **Total** | **16** |
+| Module | Test Cases | Passed | Not Run |
+|---|---:|---:|---:|
+| Admin | 4 | 4 | 0 |
+| PIM | 6 | 6 | 0 |
+| Leave | 6 | 0 | 6 |
+| **Total** | **16** | **10** | **6** |
 
 ## Execution Status
 
-Admin execution is complete: 4 test cases passed.
+Admin and PIM execution is complete: 10 test cases passed.
 
-The remaining 12 test cases in the PIM and Leave modules are Not Run and will be updated after execution.
+The remaining 6 test cases in the Leave module are Not Run and will be updated after execution.
