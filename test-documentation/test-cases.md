@@ -234,7 +234,7 @@ The test cases cover the main page elements, search functionality, filters, form
 
 **Expected Result:** The system filters leave records according to the selected date range. Reset should restore the default filter values and results.
 
-**Actual Result:** No leave records were displayed for the selected date range. Clicking Reset did not restore records, and manually clearing the date fields triggered required-field validation.
+**Actual Result:** No leave records were displayed for the selected date range. The filter could not be fully verified because matching records were unavailable. Manually clearing the date fields triggered required-field validation. Reset behavior was not conclusively verified during this execution.
 
 **Status:** BLOCKED
 
