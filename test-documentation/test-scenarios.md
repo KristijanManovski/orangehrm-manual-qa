@@ -1,4 +1,3 @@
-
 # Test Scenarios – OrangeHRM
 
 ## 1. Document Information
@@ -10,14 +9,14 @@
 | Version | OrangeHRM OS 5.9.1 |
 | Document | Test Scenarios |
 | Testing Type | Manual Functional Testing |
-| Status | Prepared – Execution Pending |
+| Status | Prepared – Partial Execution Completed |
 
 ## 2. Test Scope
 
-This document contains high-level functional test scenarios for the following OrangeHRM modules:
+This document contains 79 high-level functional test scenarios for the following OrangeHRM modules:
 
 - Admin
-- PIM (Personal Information Management)
+- PIM (Personnel Information Management)
 - Leave
 
 Scenarios are based on the functionality and navigation observed in the public OrangeHRM demo environment.
@@ -223,16 +222,33 @@ The following table maps the detailed test cases to their corresponding high-lev
 
 **Note:** The remaining high-level scenarios are not yet covered by detailed test cases. They are documented as potential future test coverage and must not be considered executed.
 
-## 7. Test Execution Notes
+## 7. Test Execution Summary
 
-- All scenarios are prepared for manual execution.
-- Actual results will be recorded during test execution.
-- Pass or Fail status will only be assigned after executing the corresponding test.
+The initial execution cycle covered 16 detailed test cases.
+
+| Module | Total Executed | Passed | Blocked | Failed |
+|---|---:|---:|---:|---:|
+| Admin | 4 | 4 | 0 | 0 |
+| PIM | 6 | 6 | 0 | 0 |
+| Leave | 6 | 4 | 2 | 0 |
+| **Total** | **16** | **14** | **2** | **0** |
+
+- Admin: all four detailed test cases passed.
+- PIM: all six detailed test cases passed.
+- Leave: four detailed test cases passed and two were blocked because matching demo records were unavailable.
+- No failed test cases were recorded.
+
+## 8. Test Execution Notes
+
+- The 79 high-level scenarios are not all executed.
+- Only the 16 detailed test cases listed in the execution documentation have been run.
+- Actual results are recorded in `execution/test-execution-results.md`.
+- Blocked tests remain blocked until suitable test data becomes available.
 - Defects will be documented separately when unexpected behavior is confirmed.
 - Screenshots will be collected as evidence where applicable.
 - Existing employee records and system configuration will not be modified without a controlled test plan.
 
-## 8. Out of Scope
+## 9. Out of Scope
 
 The following modules are not included in the initial test scope:
 
@@ -248,8 +264,10 @@ The following modules are not included in the initial test scope:
 
 These modules may be considered for future testing.
 
-## 9. Document Status
+## 10. Document Status
 
-**Current Status:** Test scenarios prepared – execution not started.
+**Current Status:** Test scenarios prepared – partial execution completed.
 
-This document will be updated if the test scope or application functionality changes.
+The initial execution cycle covered 16 detailed test cases out of the 79 documented high-level scenarios.
+
+The remaining scenarios are available for future detailed test case design and execution.
