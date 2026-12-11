@@ -1,4 +1,3 @@
-
 # Test Evidence
 
 ## 1. Purpose
@@ -32,7 +31,7 @@ Examples:
 
 ## 4. Evidence Structure
 
-Screenshots will be stored directly in this folder.
+Screenshots should be stored directly in this folder.
 
 Each screenshot should:
 
@@ -40,9 +39,45 @@ Each screenshot should:
 - Be linked to its corresponding test case or defect.
 - Avoid unnecessary personal or sensitive information.
 - Represent actual test execution results.
+- Use a descriptive filename.
 
-## 5. Evidence Status
+## 5. Evidence Collection Guidelines
 
-Evidence collection is pending actual test execution.
+- Capture screenshots during actual test execution.
+- Use screenshots to support important observations.
+- Capture relevant validation messages when applicable.
+- Do not create or modify screenshots to represent behavior that was not observed.
+- Avoid including sensitive personal information.
+- Link evidence to the relevant test case in execution documentation.
 
-No screenshots or test results are claimed until they have been collected and verified.
+## 6. Current Evidence Status
+
+The initial manual execution cycle covered 16 detailed test cases:
+
+- 14 test cases passed.
+- 2 test cases were blocked.
+- 0 failed test cases were recorded.
+
+Screenshots have not yet been added to this folder.
+
+Evidence collection remains an outstanding project activity. No screenshots are claimed until they are uploaded and verified.
+
+## 7. Planned Evidence
+
+Evidence may be added for:
+
+- Admin System Users page.
+- Admin username search.
+- Admin User Role filter.
+- Nationalities page and pagination.
+- PIM Employee List page.
+- Employee search results.
+- Employee search reset.
+- Add Employee form.
+- Employee Reports page.
+- Leave List page.
+- Assign Leave form.
+- Leave Configuration options.
+- Leave Reports options.
+- Blocked Leave filter behavior, where useful.
+
