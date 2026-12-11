@@ -1,134 +1,102 @@
-# OrangeHRM Manual QA Testing
+# OrangeHRM – Manual QA Testing Portfolio
 
 ## Project Overview
 
-This project demonstrates a structured manual QA testing process using the OrangeHRM Open Source Demo application.
+This repository contains a manual QA testing project based on the OrangeHRM demo application.
 
-The project focuses on three application modules: Admin, PIM (Personnel Information Management), and Leave.
+The project focuses on selected functionality within three modules:
 
-It includes test planning, test scenario design, detailed test cases, manual test execution, execution results, defect documentation, retesting, regression planning, and test reporting.
+- Admin
+- PIM
+- Leave
 
-The goal is to demonstrate practical manual QA skills through a documented testing project.
+The goal is to demonstrate a structured manual testing process, including test planning, scenario design, test case preparation, execution, regression testing, evidence collection, and reporting.
 
 ## Application Under Test
 
-| Item | Details |
-|---|---|
-| Application | OrangeHRM Open Source Demo |
-| Application URL | https://opensource-demo.orangehrmlive.com/ |
-| Observed Application Version | 5.9.1 |
-| Testing Type | Manual Functional Testing |
-| Test Environment | Web Browser |
-| Tested Modules | Admin, PIM, Leave |
+**Application:** OrangeHRM Demo  
+**Website:** https://opensource-demo.orangehrmlive.com/
 
-## Project Objectives
+Testing was performed through the application's user interface using the available demo environment.
 
-- Understand the application and its functionality.
-- Identify testable features within the selected modules.
-- Design positive and negative test scenarios.
-- Create detailed test cases with clear steps and expected results.
-- Validate search, filtering, forms, navigation, and UI behavior.
-- Execute test cases and document actual results.
-- Record confirmed defects when identified.
-- Document blocked tests and testing limitations.
-- Maintain organized test documentation and execution reports.
+## Project Scope
 
-## Testing Scope
-
-### In Scope
-
-**1. Admin**
-- User Management
-- Job
-- Organization
-- Qualifications
+### Admin Module
+- System users
+- User search
+- User role filtering
 - Nationalities
-- Corporate Branding
-- Configuration
 
-**2. PIM (Personnel Information Management)**
-- Employee List
-- Add Employee
-- Reports
-- Configuration
+### PIM Module
+- Employee list
+- Employee search
+- Add employee form
+- Employee reports
 
-**3. Leave**
-- Apply
-- My Leave
-- Entitlements
-- Reports
-- Configure
-- Leave List
-- Assign Leave
-
-The project contains 79 high-level test scenarios and 16 detailed test cases prepared for execution.
-
-### Out of Scope
-
-The following modules are excluded from the current testing scope:
-
-- Time
-- Recruitment
-- My Info
-- Performance
-- Dashboard
-- Directory
-- Maintenance
-- Claim
-- Buzz
+### Leave Module
+- Leave list
+- Leave filtering
+- Leave assignment form
+- Required-field validation
 
 ## Testing Approach
 
-The project follows a structured manual testing workflow:
+The project includes the following testing activities:
 
-- Application review
-- Test planning
-- Test scenario design
-- Test case preparation
-- Test data identification
 - Manual functional testing
-- Search and filter validation
-- Form and UI validation
-- Test execution documentation
-- Defect reporting
-- Retesting and regression testing planning
+- Positive and negative testing
+- UI testing
+- Search and filter testing
+- Form validation testing
+- Regression testing
+- Test evidence collection
+- Test execution reporting
 
-Only observed behavior is recorded as an actual test result. Unverified behavior is not reported as a confirmed defect.
+Testing was performed manually. This repository does not claim automated test execution.
 
-## Test Execution Summary
+## Project Results
 
-The first execution cycle covered 16 detailed test cases across Admin, PIM, and Leave.
+### Initial Test Execution
 
-| Module | Total | Passed | Blocked | Failed |
-|---|---:|---:|---:|---:|
-| Admin | 4 | 4 | 0 | 0 |
-| PIM | 6 | 6 | 0 | 0 |
-| Leave | 6 | 4 | 2 | 0 |
-| **Total** | **16** | **14** | **2** | **0** |
+| Result | Count |
+|---|---:|
+| PASS | 14 |
+| BLOCKED | 2 |
+| FAIL | 0 |
+| Total | 16 |
 
-### Execution Notes
+### Regression Testing
 
-- All four Admin test cases passed.
-- All six PIM test cases passed.
-- Four Leave test cases passed.
-- Two Leave filter test cases were blocked because matching demo records were unavailable.
-- No failed test cases were recorded in this execution cycle.
+| Result | Count |
+|---|---:|
+| PASS | 5 |
+| BLOCKED | 1 |
+| FAIL | 0 |
+| NOT RUN | 0 |
+| Total | 6 |
 
-The two blocked tests require another execution attempt when suitable demo data is available.
+### Documentation and Evidence
+
+- 79 high-level test scenarios documented.
+- 16 detailed test cases prepared and executed.
+- 10 screenshots collected as test evidence.
+- 0 confirmed defects recorded.
+
+**Coverage note:** The 16 detailed test cases represent partial execution coverage of the 79 documented scenarios. Not all documented scenarios have been executed.
+
+**Testing limitation:** Some Leave module checks were blocked because the required demo data or conditions were unavailable.
 
 ## Repository Structure
 
 ```text
 orangehrm-manual-qa/
 │
-├── README.md
-│
 ├── test-documentation/
 │   ├── application-overview.md
-│   ├── test-cases.md
-│   ├── test-environment.md
+│   ├── test-strategy.md
 │   ├── test-scenarios.md
-│   └── test-strategy.md
+│   ├── test-cases.md
+│   └── test-environment.md
 │
 ├── test-data/
 │   └── test-data.md
@@ -146,25 +114,45 @@ orangehrm-manual-qa/
 │   └── regression-results.md
 │
 ├── evidence/
-│   └── README.md
+│   ├── README.md
+│   ├── TC-ADM-001-system-users-page.png
+│   ├── TC-ADM-002-user-search.png
+│   ├── TC-ADM-003-user-role-filter.png
+│   ├── TC-ADM-004-nationalities-list.png
+│   ├── TC-PIM-001-employee-list.png
+│   ├── TC-PIM-002-employee-search.png
+│   ├── TC-PIM-005-add-employee-form.png
+│   ├── TC-PIM-006-employee-reports.png
+│   ├── TC-LEAVE-001-leave-list.png
+│   └── TC-LEAVE-004-assign-leave-form.png
 │
 └── reports/
     └── final-test-report.md
 ```
 
-## Current Project Status
+## Detailed Documentation
 
-**Initial manual test execution completed.**
+| Document | Description |
+|---|---|
+| [Application Overview](test-documentation/application-overview.md) | Application and tested modules |
+| [Test Strategy](test-documentation/test-strategy.md) | Testing objectives, scope, and approach |
+| [Test Scenarios](test-documentation/test-scenarios.md) | 79 documented high-level scenarios |
+| [Test Cases](test-documentation/test-cases.md) | 16 detailed test cases |
+| [Test Environment](test-documentation/test-environment.md) | Environment and browser details |
+| [Test Data](test-data/test-data.md) | Data used during testing |
+| [Execution Results](execution/test-execution-results.md) | Initial test execution results |
+| [Defect Documentation](defects/README.md) | Defect reporting information |
+| [Retest Results](retesting/retest-results.md) | Retesting status |
+| [Regression Results](regression/regression-results.md) | Regression execution results |
+| [Test Evidence](evidence/README.md) | Screenshot inventory |
+| [Final Test Report](reports/final-test-report.md) | Overall testing summary |
 
-- Test planning and documentation prepared.
-- 16 detailed test cases executed.
-- 14 test cases passed.
-- 2 test cases blocked.
-- 0 failed test cases recorded.
-- Defect reporting, retesting, regression execution, and evidence collection remain subject to further testing activities.
+## Key Takeaways
 
-The project is ongoing. Test documentation and reports will be updated as additional testing is performed.
+This project demonstrates practical experience with:
 
-## Author
-
-QA Testing Portfolio Project
+- Creating structured test documentation.
+- Writing test scenarios and detailed test cases.
+- Executing manual tests.
+- Validating application functionality and user input.
+- Recording
