@@ -7,7 +7,7 @@ OrangeHRM is a web-based Human Resource Management System (HRMS) designed to hel
 
 This portfolio project demonstrates manual QA testing activities performed on the OrangeHRM Open Source Demo application.
 
-The project focuses on functional testing, test documentation, test execution, and reporting.
+The project focuses on functional testing, test documentation, test execution, evidence collection, and reporting.
 
 ## 2. Application Information
 
@@ -112,6 +112,7 @@ The objectives of this project are to:
 - Execute manual test cases and record actual results.
 - Document confirmed defects when identified.
 - Maintain clear test documentation and execution reports.
+- Collect screenshots as supporting test evidence.
 
 ## 7. Testing Activities and Current Results
 
@@ -125,8 +126,9 @@ The project follows a structured manual testing workflow:
 6. Manual test execution.
 7. Execution result documentation.
 8. Defect tracking when applicable.
-9. Retesting and regression testing planning.
-10. Test reporting.
+9. Retesting and regression testing.
+10. Evidence collection.
+11. Test reporting.
 
 The initial execution cycle covered 16 detailed test cases across Admin, PIM, and Leave.
 
@@ -148,9 +150,31 @@ Two Leave filter test cases were blocked because matching demo records were unav
 - Leave configuration options were inspected without modifying settings.
 - Blocked test cases require another execution attempt when suitable demo data is available.
 - The 16 detailed test cases do not cover all 79 documented high-level scenarios.
-- Retesting, regression execution, and evidence collection remain outstanding activities.
+- Retesting and regression execution remain outstanding activities.
+- Ten supporting screenshots have been uploaded to the `evidence/` folder.
 
-## 9. Related Project Documentation
+## 9. Test Evidence
+
+The project includes 10 screenshots documenting selected application pages and testing areas.
+
+Evidence is organized in the `evidence/` directory.
+
+The screenshots cover:
+
+- Admin user management.
+- Admin user search.
+- Admin user role filtering.
+- Nationalities list.
+- PIM employee list.
+- PIM employee search.
+- Add Employee form.
+- Employee Reports page.
+- Leave List page.
+- Assign Leave form.
+
+Screenshots are provided as visual documentation of the application during the testing activities. Form screenshots document the interface only and do not indicate that records were submitted.
+
+## 10. Related Project Documentation
 
 Additional project documentation is available in the following files:
 
@@ -167,7 +191,7 @@ Additional project documentation is available in the following files:
 - `evidence/README.md` – Test evidence guidelines.
 - `reports/final-test-report.md` – Final test report.
 
-## 10. Current Project Status
+## 11. Current Project Status
 
 **Status: Initial Manual Test Execution Completed – Further Testing Pending**
 
@@ -177,7 +201,7 @@ Additional project documentation is available in the following files:
 - 2 test cases blocked.
 - 0 failed test cases recorded.
 - No confirmed defects recorded.
+- 10 evidence screenshots uploaded.
 - Retesting and regression testing remain pending.
-- Screenshots have not yet been added to the evidence folder.
 
-The project will be extended with additional test coverage, supporting evidence, and further execution activities.
+The project will be extended with additional test coverage, further execution activities, and updated reporting.
