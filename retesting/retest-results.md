@@ -1,46 +1,60 @@
-
 # Retest Results – OrangeHRM
 
 ## 1. Overview
 
-This document records the results of retesting activities performed for confirmed defects identified during OrangeHRM manual testing.
+This document records the retesting status for the OrangeHRM manual QA project.
 
-Retesting is performed to verify whether a previously reported defect has been resolved.
+Retesting is performed to verify whether a previously reported and confirmed defect has been fixed.
 
-## 2. Retest Execution Results
+## 2. Retesting Scope
 
-No retesting has been performed yet because no confirmed defects are currently available.
+Retesting will cover:
 
-| Retest ID | Defect ID | Module | Expected Result | Actual Result | Status |
-|---|---|---|---|---|---|
-| No records | - | - | - | - | Not Started |
+- Previously confirmed defects.
+- The steps required to reproduce each defect.
+- The expected behavior after a fix.
+- The actual behavior after the fix.
+- Any additional observations related to the reported issue.
 
-## 3. Retest Summary
+## 3. Retesting Preconditions
 
-| Metric | Count |
+Retesting can begin when:
+
+- A defect has been confirmed and documented.
+- A fix or relevant application change is available.
+- The affected functionality can be accessed.
+- The original reproduction steps are available.
+
+## 4. Retest Execution Results
+
+| Metric | Result |
 |---|---:|
-| Total Retests | 0 |
-| Passed | 0 |
-| Failed | 0 |
-| Blocked | 0 |
-| Not Run | 0 |
+| Confirmed defects available for retesting | 0 |
+| Retest cases executed | 0 |
+| PASS | 0 |
+| FAIL | 0 |
+| BLOCKED | 0 |
 
-## 4. Retest Status Definitions
+## 5. Retest Status
 
-- **PASS:** The defect is no longer reproducible and the expected behavior is observed.
-- **FAIL:** The defect is still reproducible.
-- **BLOCKED:** Retesting cannot be completed because of an external issue or dependency.
-- **NOT RUN:** A retest has been planned but has not yet been executed.
+**Status: Not Performed**
 
-## 5. Notes
+No retesting has been performed because no confirmed defects are currently available for retesting.
 
-- Retesting will be performed only after a defect has been confirmed and documented.
-- Each retest will reference its original Defect ID.
-- Actual results and supporting evidence will be recorded.
-- No retest results will be reported before execution.
+The defect documentation contains a reporting template, but no confirmed defect has been recorded.
 
-## 6. Current Status
+## 6. Next Steps
 
-Retesting is pending.
+Retesting will be performed if:
 
-No confirmed defects are currently available for retesting.
+1. An issue is identified and confirmed as a defect.
+2. The defect is documented with reproduction steps and expected behavior.
+3. A fix becomes available.
+4. The original test steps are executed again.
+5. The new results and supporting evidence are documented.
+
+## 7. Conclusion
+
+Retesting is currently not applicable because no confirmed defects are available.
+
+This status does not indicate that all application functionality is defect-free. It only reflects the current retesting scope and recorded project results.
