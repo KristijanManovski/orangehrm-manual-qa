@@ -1,4 +1,3 @@
-
 # Application Overview – OrangeHRM
 
 ## 1. Introduction
@@ -131,7 +130,7 @@ The initial execution cycle covered 16 detailed test cases.
 | Leave | 6 | 4 | 2 | 0 |
 | **Total** | **16** | **14** | **2** | **0** |
 
-Two Leave filter test cases were blocked because the expected filtering behavior could not be fully verified with the available demo data and date field validation.
+Two Leave test cases were blocked because the expected filtering behavior could not be fully verified with the available demo data and application conditions.
 
 ## 8. Regression Testing Results
 
@@ -145,13 +144,15 @@ Regression testing was performed separately using six selected test cases.
 | Blocked | 1 |
 | Not Run | 0 |
 
-Five regression tests passed. REG-006 remained blocked because the Leave Status filter could not be reliably verified due to date field validation behavior.
+Five regression tests passed. REG-006 remained blocked because matching records for the selected Leave status were not available to reliably verify the Leave Status filter.
+
+The blocked result does not confirm that the filter is defective.
 
 Refer to `regression/regression-results.md` for details.
 
 ## 9. Test Evidence
 
-The project includes 10 screenshots documenting selected application pages and testing activities.
+The evidence index documents 10 screenshots covering selected application pages and testing activities.
 
 Evidence covers:
 
@@ -166,7 +167,7 @@ Evidence covers:
 - Leave List page.
 - Assign Leave form.
 
-Screenshots are stored in the `evidence/` directory.
+Screenshots are referenced in `evidence/README.md`.
 
 Form screenshots document the interface only and do not indicate that records were submitted.
 
@@ -177,23 +178,19 @@ Form screenshots document the interface only and do not indicate that records we
 - Only behavior observed during testing is recorded as an actual result.
 - Add Employee and Assign Leave forms were inspected without submitting changes.
 - Leave configuration options were inspected without modifying settings.
-- Two initial Leave filter test cases were blocked.
+- Two initial Leave test cases were blocked.
 - One regression test remains blocked.
 - The 16 detailed test cases do not cover all 79 documented high-level scenarios.
 - No confirmed defects have been recorded.
 
 ## 11. Related Project Documentation
 
-- `README.md` – Project introduction and repository structure.
+- `README.md` – Project introduction and repository overview.
 - `test-documentation/test-strategy.md` – Testing strategy and approach.
-- `test-documentation/test-scenarios.md` – High-level test scenarios.
 - `test-documentation/test-cases.md` – Detailed manual test cases.
-- `test-documentation/test-environment.md` – Test environment details.
-- `test-data/test-data.md` – Test data documentation.
 - `execution/test-execution-results.md` – Initial test execution results.
-- `defects/README.md` – Defect tracking documentation.
-- `retesting/retest-results.md` – Retesting results.
 - `regression/regression-results.md` – Regression test results.
+- `retesting/retest-results.md` – Retesting results.
 - `evidence/README.md` – Test evidence index.
 - `reports/final-test-report.md` – Final test report.
 
@@ -209,7 +206,7 @@ Form screenshots document the interface only and do not indicate that records we
 - 6 regression tests executed.
 - 5 regression tests passed.
 - 1 regression test blocked.
-- 10 evidence screenshots uploaded.
+- 10 screenshots documented in the evidence index.
 - No confirmed defects recorded.
 
-The project demonstrates a documented manual QA workflow. Additional detailed test coverage may be added in future testing activities.
+The project demonstrates a structured manual QA workflow. Additional detailed test coverage may be added in future testing activities.
