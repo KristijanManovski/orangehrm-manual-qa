@@ -7,17 +7,17 @@ This document records the manual test execution results for the OrangeHRM Open S
 
 Test execution covers the Admin, PIM, and Leave modules.
 
-The Admin module test cases have been executed. PIM and Leave test cases remain pending.
+Admin and PIM test execution is complete. Leave test execution is pending.
 
 ## 2. Test Execution Summary
 
 | Metric | Count |
 |---|---:|
 | Total Test Cases | 16 |
-| Passed | 4 |
+| Passed | 10 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 12 |
+| Not Run | 6 |
 
 ## 3. Admin Module
 
@@ -32,12 +32,12 @@ The Admin module test cases have been executed. PIM and Leave test cases remain 
 
 | Test Case ID | Test Case Name | Priority | Actual Result | Status |
 |---|---|---|---|---|
-| TC-PIM-001 | Verify Employee List Page | High | Not executed | Not Run |
-| TC-PIM-002 | Verify Employee Search by Name | High | Not executed | Not Run |
-| TC-PIM-003 | Verify Employee Search by Employee ID | High | Not executed | Not Run |
-| TC-PIM-004 | Verify Employee Search Reset | Medium | Not executed | Not Run |
-| TC-PIM-005 | Verify Add Employee Form | High | Not executed | Not Run |
-| TC-PIM-006 | Verify Employee Reports Page | Medium | Not executed | Not Run |
+| TC-PIM-001 | Verify Employee List Page | High | Employee Information page displayed all expected search fields and table columns. The Add button was visible. | PASS |
+| TC-PIM-002 | Verify Employee Search by Name | High | Searching by employee name returned one matching employee record. | PASS |
+| TC-PIM-003 | Verify Employee Search by Employee ID | High | Searching by Employee ID returned the matching employee record. | PASS |
+| TC-PIM-004 | Verify Employee Search Reset | Medium | Reset cleared the search fields and restored the employee list, displaying 15 records. | PASS |
+| TC-PIM-005 | Verify Add Employee Form | High | Add Employee form displayed all expected fields and controls, including Save and Cancel. No employee was created. | PASS |
+| TC-PIM-006 | Verify Employee Reports Page | Medium | Employee Reports page displayed the Report Name field, Reset and Search buttons, Add button, and four report records. | PASS |
 
 ## 5. Leave Module
 
@@ -65,9 +65,14 @@ The Admin module test cases have been executed. PIM and Leave test cases remain 
 - Screenshots should be collected when they provide useful supporting evidence.
 - Shared demo data and configuration must not be changed without a controlled test plan.
 - No test result should be marked PASS or FAIL before execution.
+- Add Employee form was inspected without saving or creating a new employee record.
 
 ## 8. Current Execution Status
 
-Admin module execution is complete: 4 test cases passed.
+Admin module: 4 test cases passed.
 
-PIM and Leave execution is pending: 12 test cases remain Not Run.
+PIM module: 6 test cases passed.
+
+Leave module: 6 test cases remain Not Run.
+
+Overall: 10 of 16 test cases passed. No failed or blocked test cases were recorded.
