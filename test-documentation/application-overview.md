@@ -5,17 +5,20 @@
 
 OrangeHRM is a web-based Human Resource Management System (HRMS) designed to help organizations manage employee-related processes.
 
-This project focuses on manual functional testing of the OrangeHRM Open Source demo application.
+This portfolio project demonstrates manual QA testing activities performed on the OrangeHRM Open Source Demo application.
+
+The project focuses on functional testing, test documentation, test execution, and reporting.
 
 ## 2. Application Information
 
 | Field | Details |
 |---|---|
 | Application Name | OrangeHRM |
-| Application Type | Web-based HR Management System |
+| Application Type | Web-based Human Resource Management System |
 | Application Version | 5.9.1 (observed during initial review) |
 | Application URL | https://opensource-demo.orangehrmlive.com/ |
 | Testing Approach | Manual QA Testing |
+| Testing Type | Manual Functional Testing |
 | Project Type | QA Portfolio Project |
 
 ## 3. Main Application Modules
@@ -43,9 +46,9 @@ This project focuses on three selected modules.
 
 ### 4.1 Admin
 
-The Admin module provides administrative functionality for managing system users and configuration.
+The Admin module provides functionality for managing system users and administrative settings.
 
-Areas identified for testing:
+Areas included in the project scope:
 
 - User Management
 - Job
@@ -59,7 +62,7 @@ Areas identified for testing:
 
 The PIM module provides employee information management functionality.
 
-Areas identified for testing:
+Areas included in the project scope:
 
 - Employee List
 - Add Employee
@@ -70,7 +73,7 @@ Areas identified for testing:
 
 The Leave module provides functionality related to employee leave management.
 
-Areas identified for testing:
+Areas included in the project scope:
 
 - Apply
 - My Leave
@@ -82,7 +85,7 @@ Areas identified for testing:
 
 ## 5. Out of Scope
 
-The following modules are excluded from this project's current testing scope:
+The following modules are excluded from the current testing project:
 
 - Time
 - Recruitment
@@ -98,44 +101,83 @@ These modules may be considered in future testing activities.
 
 ## 6. Testing Objectives
 
-The main objectives of this project are to:
+The objectives of this project are to:
 
-- Verify the functionality of selected application modules.
+- Understand the functionality of the selected application modules.
+- Identify testable features and workflows.
+- Prepare structured test scenarios and detailed test cases.
 - Validate search and filtering functionality.
-- Verify form fields and required-field validation.
+- Verify form fields and visible validation behavior.
 - Check navigation and page accessibility.
-- Identify and document reproducible defects.
-- Perform retesting when defects are fixed.
-- Perform regression testing on selected functionality.
-- Prepare clear and structured QA documentation.
+- Execute manual test cases and record actual results.
+- Document confirmed defects when identified.
+- Maintain clear test documentation and execution reports.
 
-## 7. Testing Approach
+## 7. Testing Activities and Current Results
 
-Testing will be performed manually using documented test scenarios and detailed test cases.
+The project follows a structured manual testing workflow:
 
-The testing process will include:
+1. Application review.
+2. Test planning.
+3. Test scenario preparation.
+4. Detailed test case preparation.
+5. Test data identification.
+6. Manual test execution.
+7. Execution result documentation.
+8. Defect tracking when applicable.
+9. Retesting and regression testing planning.
+10. Test reporting.
 
-1. Reviewing the application and selected modules.
-2. Preparing test scenarios and test cases.
-3. Identifying suitable test data.
-4. Executing test cases.
-5. Recording actual results and execution status.
-6. Documenting defects when confirmed.
-7. Performing retesting and regression testing where applicable.
-8. Preparing the final test report.
+The initial execution cycle covered 16 detailed test cases across Admin, PIM, and Leave.
 
-## 8. Important Testing Notes
+| Module | Total | Passed | Blocked | Failed |
+|---|---:|---:|---:|---:|
+| Admin | 4 | 4 | 0 | 0 |
+| PIM | 6 | 6 | 0 | 0 |
+| Leave | 6 | 4 | 2 | 0 |
+| **Total** | **16** | **14** | **2** | **0** |
 
-- The application is a public demo environment.
-- Existing data may change between test sessions.
-- Only actions within the defined project scope will be tested.
-- Destructive or potentially disruptive operations will be avoided.
-- No defect will be reported without sufficient evidence.
+Two Leave filter test cases were blocked because matching demo records were unavailable.
 
-## 9. Current Project Status
+## 8. Testing Notes and Limitations
 
-Application review and test documentation preparation have been completed.
+- Testing was performed against a publicly available demo application.
+- Existing demo records may change between test sessions.
+- Only behavior observed during testing is recorded as an actual result.
+- Add Employee and Assign Leave forms were inspected without submitting changes.
+- Leave configuration options were inspected without modifying settings.
+- Blocked test cases require another execution attempt when suitable demo data is available.
+- The 16 detailed test cases do not cover all 79 documented high-level scenarios.
+- Retesting, regression execution, and evidence collection remain outstanding activities.
 
-Test execution has not started.
+## 9. Related Project Documentation
 
-**Current Status:** Test Planning Completed – Execution Pending.
+Additional project documentation is available in the following files:
+
+- `README.md` – Project introduction and repository structure.
+- `test-documentation/test-strategy.md` – Testing strategy and approach.
+- `test-documentation/test-scenarios.md` – High-level test scenarios.
+- `test-documentation/test-cases.md` – Detailed manual test cases.
+- `test-documentation/test-environment.md` – Test environment details.
+- `test-data/test-data.md` – Test data documentation.
+- `execution/test-execution-results.md` – Actual test execution results.
+- `defects/README.md` – Defect tracking documentation.
+- `retesting/retest-results.md` – Retesting results.
+- `regression/regression-results.md` – Regression test results.
+- `evidence/README.md` – Test evidence guidelines.
+- `reports/final-test-report.md` – Final test report.
+
+## 10. Current Project Status
+
+**Status: Initial Manual Test Execution Completed – Further Testing Pending**
+
+- 79 high-level test scenarios documented.
+- 16 detailed test cases executed.
+- 14 test cases passed.
+- 2 test cases blocked.
+- 0 failed test cases recorded.
+- No confirmed defects recorded.
+- Retesting and regression testing remain pending.
+- Screenshots have not yet been added to the evidence folder.
+
+The project will be extended with additional test coverage, supporting evidence, and further execution activities.
