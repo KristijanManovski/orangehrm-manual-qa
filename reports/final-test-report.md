@@ -4,7 +4,7 @@
 
 This report summarizes the manual QA testing activities performed on the OrangeHRM demo application.
 
-The project focuses on selected functionality within the following modules:
+The project focuses on selected functionality within three modules:
 
 - Admin
 - PIM
@@ -34,7 +34,7 @@ The tested functionality included:
 - Leave assignment form
 - Required-field validation
 
-The project contains 79 documented high-level test scenarios. The detailed execution covered a smaller subset of these scenarios.
+The project contains 79 documented high-level test scenarios. Detailed execution covered a smaller subset of these scenarios.
 
 ## 3. Test Execution Summary
 
@@ -45,7 +45,7 @@ A total of 16 detailed test cases were executed.
 | PASS | 14 |
 | BLOCKED | 2 |
 | FAIL | 0 |
-| Total | 16 |
+| **Total** | **16** |
 
 ### Execution Observations
 
@@ -65,11 +65,11 @@ A separate regression activity was performed using 6 selected regression checks.
 | BLOCKED | 1 |
 | FAIL | 0 |
 | NOT RUN | 0 |
-| Total | 6 |
+| **Total** | **6** |
 
 The regression checks re-verified selected previously tested functionality.
 
-One regression check remained blocked because the required conditions could not be reliably verified in the available demo environment.
+One regression check remained blocked because matching records for the selected Leave status could not be found to reliably verify the filter behavior.
 
 ## 5. Retesting Summary
 
@@ -77,7 +77,7 @@ One regression check remained blocked because the required conditions could not 
 
 No retesting was performed because no confirmed defects were available for retesting.
 
-Retesting will be performed if a confirmed defect is identified, fixed, and made available for verification.
+Retesting may be performed if a confirmed defect is identified, fixed, and made available for verification.
 
 Regression testing was performed as a separate testing activity. It should not be confused with retesting.
 
@@ -88,17 +88,15 @@ Regression testing was performed as a separate testing activity. It should not b
 | Confirmed defects | 0 |
 | Defects available for retesting | 0 |
 
-No confirmed defects were recorded in the current project.
+No confirmed defects were recorded during the documented testing activities.
 
-This does not establish that the application is completely free of defects. It reflects only the results of the documented testing scope.
+This does not establish that the application is completely free of defects. It reflects only the results within the documented testing scope.
 
 ## 7. Test Evidence
 
-A total of 10 screenshots were collected and uploaded to the `evidence/` folder.
+The evidence inventory documents 10 screenshots associated with selected test execution activities.
 
-The screenshots provide supporting evidence for selected test execution activities.
-
-The complete evidence inventory is available in:
+The screenshot list and descriptions are available in:
 
 `evidence/README.md`
 
@@ -110,12 +108,9 @@ The project includes the following documentation:
 - Test strategy
 - Test scenarios
 - Detailed test cases
-- Test environment
-- Test data
 - Test execution results
-- Defect documentation
-- Retesting status
 - Regression results
+- Retesting results
 - Test evidence inventory
 - Final test report
 
@@ -129,4 +124,12 @@ The following limitations affected the project:
 - Only 16 of the 79 documented high-level scenarios were covered by detailed test execution.
 - Full application coverage was outside the project scope.
 
-## 10. Overall
+## 10. Overall Conclusion
+
+The documented testing activities covered selected functionality in the Admin, PIM, and Leave modules of OrangeHRM.
+
+The execution resulted in 14 PASS and 2 BLOCKED test cases, with no confirmed defects recorded. Regression testing resulted in 5 PASS and 1 BLOCKED check.
+
+The project demonstrates a structured manual QA workflow, including test planning, test case design, execution, regression testing, evidence documentation, and final reporting.
+
+The results represent partial testing coverage and should not be interpreted as confirmation that the entire application is defect-free.
