@@ -1,9 +1,8 @@
-
 # Regression Test Results
 
 ## 1. Purpose
 
-The purpose of regression testing is to verify that existing functionality continues to work correctly after application changes, updates, or defect fixes.
+The purpose of regression testing is to recheck selected previously tested functionality and verify that it continues to behave as expected.
 
 ## 2. Regression Testing Scope
 
@@ -36,16 +35,22 @@ Testing focused on previously tested features and their expected behavior.
 | Blocked | 1 |
 | Not Run | 0 |
 
-## 5. Notes
+## 5. Execution Notes
 
 - Five regression tests were executed successfully.
-- REG-006 was blocked because the date fields displayed required validation when cleared.
-- Clicking Reset restored previously entered dates.
-- The Leave Status filter could not be reliably verified.
+- REG-006 was blocked because the Leave Status filter could not be reliably verified.
+- The date fields initially contained previously populated values.
+- Manually clearing the date fields triggered required-field validation.
+- Clicking Reset restored the previously entered date values.
+- No matching leave records were available to verify the selected status filter.
 - No confirmed defects were identified during regression testing.
 
 ## 6. Overall Status
 
 **Completed with 1 Blocked Test**
 
-Regression testing was completed for the selected functionality. One test remains blocked due to the date field validation behavior.
+Regression testing was completed for the selected functionality.
+
+Five regression tests passed, while one Leave Status filter test remained blocked because the required conditions for reliable verification were unavailable.
+
+The blocked result does not indicate that the functionality passed or failed. Further verification is required when suitable demo data is available.
