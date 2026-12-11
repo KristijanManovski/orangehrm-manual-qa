@@ -7,26 +7,26 @@ This document records the manual test execution results for the OrangeHRM Open S
 
 Test execution covers the Admin, PIM, and Leave modules.
 
-All test cases are currently prepared but have not yet been executed. Results will be updated based on actual application behavior.
+The Admin module test cases have been executed. PIM and Leave test cases remain pending.
 
 ## 2. Test Execution Summary
 
 | Metric | Count |
 |---|---:|
 | Total Test Cases | 16 |
-| Passed | 0 |
+| Passed | 4 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 16 |
+| Not Run | 12 |
 
 ## 3. Admin Module
 
 | Test Case ID | Test Case Name | Priority | Actual Result | Status |
 |---|---|---|---|---|
-| TC-ADM-001 | Verify System Users Page | High | Not executed | Not Run |
-| TC-ADM-002 | Verify User Search by Username | High | Not executed | Not Run |
-| TC-ADM-003 | Verify User Role Filter | Medium | Not executed | Not Run |
-| TC-ADM-004 | Verify Nationalities List | Medium | Not executed | Not Run |
+| TC-ADM-001 | Verify System Users Page | High | System Users page opened successfully. All expected search fields, table columns, and Add button were displayed. | PASS |
+| TC-ADM-002 | Verify User Search by Username | High | Searching for username Admin returned one matching user record. | PASS |
+| TC-ADM-003 | Verify User Role Filter | Medium | Filtering by Admin role returned three users with the Admin role. | PASS |
+| TC-ADM-004 | Verify Nationalities List | Medium | Nationalities page displayed 193 records across four pages. Country and Actions columns and pagination controls were visible. | PASS |
 
 ## 4. PIM Module
 
@@ -59,9 +59,8 @@ All test cases are currently prepared but have not yet been executed. Results wi
 
 ## 7. Execution Notes
 
-- Test results must reflect actual application behavior.
-- Each test case must be executed using its documented steps.
-- Actual results must describe what was observed.
+- Test results reflect observed application behavior.
+- Actual results describe what was observed during execution.
 - Failed tests must be reviewed before creating a defect report.
 - Screenshots should be collected when they provide useful supporting evidence.
 - Shared demo data and configuration must not be changed without a controlled test plan.
@@ -69,6 +68,6 @@ All test cases are currently prepared but have not yet been executed. Results wi
 
 ## 8. Current Execution Status
 
-Test execution has not started.
+Admin module execution is complete: 4 test cases passed.
 
-All 16 documented test cases remain Not Run.
+PIM and Leave execution is pending: 12 test cases remain Not Run.
