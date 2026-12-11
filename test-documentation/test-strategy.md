@@ -59,6 +59,7 @@ Testing covers the following modules and their documented functionality.
 - Assign Leave
 
 Detailed coverage is maintained in:
+
 - `test-documentation/test-scenarios.md`
 - `test-documentation/test-cases.md`
 
@@ -223,12 +224,12 @@ Current execution results:
 - 2 BLOCKED.
 - 0 FAIL.
 - 0 confirmed defects recorded.
+- 10 evidence screenshots uploaded.
 
 The project also contains 79 documented high-level test scenarios. The 16 detailed test cases represent partial execution coverage, not completion of all scenarios.
 
 The following activities remain outstanding:
 
-- Collect and upload actual test screenshots.
 - Execute the prepared regression test cases.
 - Investigate and retry the two blocked Leave filter test cases when suitable demo data is available.
 - Expand detailed test coverage.
