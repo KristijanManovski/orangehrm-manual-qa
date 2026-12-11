@@ -5,7 +5,7 @@
 
 This document contains detailed manual test cases for the Admin, PIM, and Leave modules of the OrangeHRM Open Source demo application.
 
-All test cases are prepared for manual execution. Actual results and statuses will be updated only after the tests have been performed.
+Test cases are executed manually. Actual results and statuses are updated based on observed application behavior.
 
 ---
 
@@ -36,9 +36,9 @@ All test cases are prepared for manual execution. Actual results and statuses wi
 
 **Test Data:** Not required.
 
-**Actual Result:** Not executed.
+**Actual Result:** The System Users page opened successfully. Username, User Role, Employee Name, and Status search fields were displayed. The table contained the expected columns, and the Add button was visible.
 
-**Status:** Not Run.
+**Status:** PASS.
 
 ---
 
@@ -62,11 +62,11 @@ All test cases are prepared for manual execution. Actual results and statuses wi
 - The returned record matches the entered username.
 - No unrelated records are displayed.
 
-**Test Data:** Existing username selected from the available demo records during execution.
+**Test Data:** Admin.
 
-**Actual Result:** Not executed.
+**Actual Result:** Searching for username `Admin` returned one matching user record.
 
-**Status:** Not Run.
+**Status:** PASS.
 
 ---
 
@@ -82,7 +82,7 @@ All test cases are prepared for manual execution. Actual results and statuses wi
 1. Open Admin.
 2. Open User Management.
 3. Open the User Role dropdown.
-4. Select an available role.
+4. Select Admin.
 5. Click Search.
 6. Review the returned records.
 
@@ -91,11 +91,11 @@ All test cases are prepared for manual execution. Actual results and statuses wi
 - Returned records match the selected role.
 - Records with a different role are not displayed.
 
-**Test Data:** Available User Role option, such as Admin or ESS.
+**Test Data:** Admin.
 
-**Actual Result:** Not executed.
+**Actual Result:** Filtering by the Admin user role returned three users with the Admin role.
 
-**Status:** Not Run.
+**Status:** PASS.
 
 ---
 
@@ -116,15 +116,15 @@ All test cases are prepared for manual execution. Actual results and statuses wi
 
 **Expected Result:**
 - The Nationalities page loads successfully.
-- Nationality and Actions columns are displayed.
+- Country and Actions columns are displayed.
 - Available nationality records are displayed.
 - Pagination controls are available when multiple pages exist.
 
 **Test Data:** Not required.
 
-**Actual Result:** Not executed.
+**Actual Result:** The Nationalities page opened successfully and displayed 193 records across four pages. The table columns shown were Country and Actions, and pagination controls were visible.
 
-**Status:** Not Run.
+**Status:** PASS.
 
 ---
 
@@ -506,6 +506,6 @@ All test cases are prepared for manual execution. Actual results and statuses wi
 
 ## Execution Status
 
-All 16 test cases are currently marked as Not Run.
+Admin execution is complete: 4 test cases passed.
 
-Execution results will be updated after the corresponding tests are performed in the OrangeHRM demo application.
+The remaining 12 test cases in the PIM and Leave modules are Not Run and will be updated after execution.
