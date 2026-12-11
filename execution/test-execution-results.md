@@ -1,4 +1,3 @@
-
 # OrangeHRM – Test Execution Results
 
 ## 1. Overview
@@ -7,7 +6,7 @@ This document records the manual test execution results for the OrangeHRM Open S
 
 Test execution covers the Admin, PIM, and Leave modules.
 
-All 16 documented test cases have been reviewed and executed. Fourteen test cases passed, while two Leave test cases were blocked because matching demo records were unavailable.
+All 16 documented test cases were executed. Fourteen test cases passed, while two Leave test cases were blocked because matching demo records were unavailable.
 
 ## 2. Test Execution Summary
 
@@ -44,7 +43,7 @@ All 16 documented test cases have been reviewed and executed. Fourteen test case
 | Test Case ID | Test Case Name | Priority | Actual Result | Status |
 |---|---|---|---|---|
 | TC-LEAVE-001 | Verify Leave List Page | High | Leave List page displayed all expected search fields, table columns, and Reset and Search buttons. | PASS |
-| TC-LEAVE-002 | Verify Leave List Date Filters | Medium | No leave records were displayed for the selected date range (01 February 2026). Reset did not restore records, and manually clearing the date fields triggered required-field validation. | BLOCKED |
+| TC-LEAVE-002 | Verify Leave List Date Filters | Medium | No leave records were displayed for the selected date range. The filter could not be fully verified because matching records were unavailable. Manually clearing the date fields triggered required-field validation. Reset behavior was not conclusively verified during this execution. | BLOCKED |
 | TC-LEAVE-003 | Verify Leave Status Filter | Medium | No leave records were displayed after applying the Pending Approval status filter. | BLOCKED |
 | TC-LEAVE-004 | Verify Assign Leave Form | High | Assign Leave form displayed Employee Name, Leave Type, Leave Balance, From Date, To Date, Comments, and Assign button. No leave assignment was submitted. | PASS |
 | TC-LEAVE-005 | Verify Leave Configuration Options | Medium | Leave Configuration menu displayed Leave Period, Leave Types, Work Week, and Holidays. | PASS |
@@ -54,7 +53,7 @@ All 16 documented test cases have been reviewed and executed. Fourteen test case
 
 - **PASS:** Actual result matches the expected result.
 - **FAIL:** Actual result differs from the expected result.
-- **BLOCKED:** Test execution cannot be completed because required data or an external dependency is unavailable.
+- **BLOCKED:** Test execution or verification cannot be completed because required data or an external dependency is unavailable.
 - **NOT RUN:** Test case has not yet been executed.
 
 ## 7. Execution Notes
@@ -63,7 +62,7 @@ All 16 documented test cases have been reviewed and executed. Fourteen test case
 - Actual results describe what was observed during execution.
 - Two Leave test cases were blocked because matching leave records were unavailable.
 - No failed test cases were recorded.
-- Screenshots should be collected when they provide useful supporting evidence.
+- A total of 10 screenshots were collected as supporting test evidence.
 - Shared demo data and configuration must not be changed without a controlled test plan.
 - Add Employee form was inspected without saving or creating a new employee record.
 - Assign Leave form was inspected without submitting a leave assignment.
