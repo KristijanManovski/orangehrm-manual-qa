@@ -13,14 +13,14 @@ This report summarizes the manual testing activities performed on the OrangeHRM 
 
 ## 2. Testing Objectives
 
-The objectives of this testing project are to:
+The objectives of this testing project were to:
 
 - Verify key application functionality.
 - Validate search and filtering features.
 - Check form fields and input validation.
-- Identify and document application defects.
-- Perform retesting when defects are fixed.
-- Perform regression testing on selected functionality.
+- Identify and document potential application defects.
+- Record test execution results.
+- Prepare test cases for future retesting and regression testing.
 
 ## 3. Testing Scope
 
@@ -44,34 +44,59 @@ The objectives of this testing project are to:
 
 ## 4. Test Execution Summary
 
+A total of 16 detailed test cases were executed.
+
 | Metric | Result |
 |---|---:|
 | Total Test Cases | 16 |
-| Passed | 0 |
+| Passed | 14 |
 | Failed | 0 |
-| Blocked | 0 |
-| Not Run | 16 |
+| Blocked | 2 |
+| Not Run | 0 |
 
-**Execution Status:** Pending
+**Execution Status:** Partial Execution Completed
 
-The test cases have been documented but have not yet been executed.
+### Results by Module
+
+| Module | Total | Passed | Failed | Blocked |
+|---|---:|---:|---:|---:|
+| Admin | 4 | 4 | 0 | 0 |
+| PIM | 6 | 6 | 0 | 0 |
+| Leave | 6 | 4 | 0 | 2 |
+| **Total** | **16** | **14** | **0** | **2** |
+
+### Blocked Test Cases
+
+The following test cases were blocked because the available demo data did not provide matching leave records:
+
+- **TC-LEAVE-002 – Verify Leave List Date Filters**
+- **TC-LEAVE-003 – Verify Leave Status Filter**
+
+These test cases could not be fully verified. They were marked as BLOCKED rather than FAILED because the expected filtering behavior could not be confirmed with the available data.
+
+Refer to `execution/test-execution-results.md` for detailed execution results.
 
 ## 5. Defect Summary
 
 | Metric | Result |
 |---|---:|
-| Total Confirmed Defects | 0 |
+| Confirmed Defects Recorded | 0 |
 | Open Defects | 0 |
 | Fixed Defects | 0 |
 | Retested Defects | 0 |
 
-No confirmed defects are reported at this stage.
+No confirmed defects have been recorded in the current execution results.
+
+This does not mean that all application functionality is defect-free. Testing was limited to the documented test cases and available demo data.
+
+Refer to `defects/README.md` for defect documentation.
 
 ## 6. Retesting and Regression Testing
 
-Retesting and regression testing are documented separately.
+Retesting and regression testing have not yet been performed as separate testing activities.
 
-Both activities are pending actual execution.
+- Retesting results: Pending
+- Regression testing results: Pending
 
 Refer to:
 
@@ -80,21 +105,28 @@ Refer to:
 
 ## 7. Test Evidence
 
-Screenshots and supporting evidence will be stored in the `evidence/` folder.
+The `evidence/` folder is prepared for screenshots and supporting test evidence.
 
-Evidence collection is pending actual test execution.
+Screenshots have not yet been added.
+
+Evidence collection remains an outstanding project activity.
 
 ## 8. Risks and Limitations
 
-- Testing is performed against the publicly available OrangeHRM demo environment.
+- Testing was performed against the publicly available OrangeHRM demo environment.
 - Demo data and application availability may change.
 - Access to certain functionality may be restricted.
-- Results represent only the functionality covered by the documented test cases.
+- Two Leave test cases could not be fully verified because matching records were unavailable.
+- Only 16 detailed test cases have been executed.
+- The project contains 79 high-level test scenarios, so the current execution does not represent complete coverage of all documented scenarios.
+- Retesting, regression testing, and evidence collection remain outstanding.
 
 ## 9. Final Conclusion
 
-This project establishes a structured manual QA testing process for the OrangeHRM application.
+The initial manual testing cycle covered selected functionality in the Admin, PIM, and Leave modules.
 
-Test execution, defect reporting, retesting, regression testing, and final evaluation remain pending.
+Out of 16 executed test cases, 14 passed and 2 were blocked. No failed test cases or confirmed defects were recorded during this execution.
 
-The final testing conclusion will be updated after all planned activities have been completed.
+The results demonstrate successful verification of the tested functionality within the defined scope. However, the project is not considered fully completed because additional test scenario coverage, evidence collection, retesting, and regression testing remain outstanding.
+
+Further testing is recommended to improve coverage and verify the remaining functionality.
