@@ -187,8 +187,12 @@ Form screenshots document the interface only and do not indicate that records we
 
 - `README.md` – Project introduction and repository overview.
 - `test-documentation/test-strategy.md` – Testing strategy and approach.
+- `test-documentation/test-scenarios.md` – Documented high-level test scenarios.
 - `test-documentation/test-cases.md` – Detailed manual test cases.
+- `test-documentation/test-environment.md` – Testing environment and browser information.
+- `test-data/test-data.md` – Test data documentation.
 - `execution/test-execution-results.md` – Initial test execution results.
+- `defects/README.md` – Defect tracking structure.
 - `regression/regression-results.md` – Regression test results.
 - `retesting/retest-results.md` – Retesting results.
 - `evidence/README.md` – Test evidence index.
