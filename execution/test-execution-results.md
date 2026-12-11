@@ -7,17 +7,17 @@ This document records the manual test execution results for the OrangeHRM Open S
 
 Test execution covers the Admin, PIM, and Leave modules.
 
-Admin and PIM test execution is complete. Leave test execution is pending.
+All 16 documented test cases have been reviewed and executed. Fourteen test cases passed, while two Leave test cases were blocked because matching demo records were unavailable.
 
 ## 2. Test Execution Summary
 
 | Metric | Count |
 |---|---:|
 | Total Test Cases | 16 |
-| Passed | 10 |
+| Passed | 14 |
 | Failed | 0 |
-| Blocked | 0 |
-| Not Run | 6 |
+| Blocked | 2 |
+| Not Run | 0 |
 
 ## 3. Admin Module
 
@@ -43,29 +43,31 @@ Admin and PIM test execution is complete. Leave test execution is pending.
 
 | Test Case ID | Test Case Name | Priority | Actual Result | Status |
 |---|---|---|---|---|
-| TC-LEAVE-001 | Verify Leave List Page | High | Not executed | Not Run |
-| TC-LEAVE-002 | Verify Leave List Date Filters | Medium | Not executed | Not Run |
-| TC-LEAVE-003 | Verify Leave Status Filter | Medium | Not executed | Not Run |
-| TC-LEAVE-004 | Verify Assign Leave Form | High | Not executed | Not Run |
-| TC-LEAVE-005 | Verify Leave Configuration Options | Medium | Not executed | Not Run |
-| TC-LEAVE-006 | Verify Leave Reports Options | Medium | Not executed | Not Run |
+| TC-LEAVE-001 | Verify Leave List Page | High | Leave List page displayed all expected search fields, table columns, and Reset and Search buttons. | PASS |
+| TC-LEAVE-002 | Verify Leave List Date Filters | Medium | No leave records were displayed for the selected date range (01 February 2026). Reset did not restore records, and manually clearing the date fields triggered required-field validation. | BLOCKED |
+| TC-LEAVE-003 | Verify Leave Status Filter | Medium | No leave records were displayed after applying the Pending Approval status filter. | BLOCKED |
+| TC-LEAVE-004 | Verify Assign Leave Form | High | Assign Leave form displayed Employee Name, Leave Type, Leave Balance, From Date, To Date, Comments, and Assign button. No leave assignment was submitted. | PASS |
+| TC-LEAVE-005 | Verify Leave Configuration Options | Medium | Leave Configuration menu displayed Leave Period, Leave Types, Work Week, and Holidays. | PASS |
+| TC-LEAVE-006 | Verify Leave Reports Options | Medium | Leave Reports section displayed both Leave Entitlements and Usage Report and My Leave Entitlements and Usage Report options. | PASS |
 
 ## 6. Execution Status Definitions
 
 - **PASS:** Actual result matches the expected result.
 - **FAIL:** Actual result differs from the expected result.
-- **BLOCKED:** Test execution cannot continue because of an external issue or dependency.
+- **BLOCKED:** Test execution cannot be completed because required data or an external dependency is unavailable.
 - **NOT RUN:** Test case has not yet been executed.
 
 ## 7. Execution Notes
 
 - Test results reflect observed application behavior.
 - Actual results describe what was observed during execution.
-- Failed tests must be reviewed before creating a defect report.
+- Two Leave test cases were blocked because matching leave records were unavailable.
+- No failed test cases were recorded.
 - Screenshots should be collected when they provide useful supporting evidence.
 - Shared demo data and configuration must not be changed without a controlled test plan.
-- No test result should be marked PASS or FAIL before execution.
 - Add Employee form was inspected without saving or creating a new employee record.
+- Assign Leave form was inspected without submitting a leave assignment.
+- Leave configuration options were inspected without modifying settings.
 
 ## 8. Current Execution Status
 
@@ -73,6 +75,6 @@ Admin module: 4 test cases passed.
 
 PIM module: 6 test cases passed.
 
-Leave module: 6 test cases remain Not Run.
+Leave module: 4 test cases passed and 2 test cases blocked.
 
-Overall: 10 of 16 test cases passed. No failed or blocked test cases were recorded.
+Overall: 14 of 16 test cases passed, 2 were blocked, and 0 failed.
