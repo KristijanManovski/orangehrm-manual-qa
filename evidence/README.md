@@ -1,83 +1,64 @@
+
 # Test Evidence
 
 ## 1. Purpose
 
-This folder contains screenshots and other supporting evidence collected during manual testing of the OrangeHRM application.
+This folder contains screenshots and supporting evidence collected during manual testing of the OrangeHRM application.
 
-Evidence is used to support test execution results and confirmed defect reports.
+Evidence supports test execution results and documented observations.
 
 ## 2. Evidence Collection
 
-Screenshots may be collected for:
+Screenshots were collected for selected test cases covering:
 
-- Successful test execution (PASS).
-- Failed test execution (FAIL).
-- Unexpected application behavior.
-- Validation messages.
-- Search and filtering results.
-- Defect reproduction and retesting.
+- Admin
+- PIM
+- Leave
 
 ## 3. Evidence Naming Convention
 
-Evidence files should follow this naming convention:
+Evidence files follow this naming convention:
 
 `TEST-ID_description.png`
 
-Examples:
+Each filename identifies the related test case.
 
-- `TC-ADM-001-system-users-page.png`
-- `TC-PIM-001-employee-list.png`
-- `TC-LEAVE-001-leave-list.png`
+## 4. Evidence Files
 
-## 4. Evidence Structure
+The following screenshots are currently stored in this folder:
 
-Screenshots should be stored directly in this folder.
+| Test Case ID | Evidence File | Description |
+|---|---|---|
+| TC-ADM-001 | TC-ADM-001-system-users-page.png | System Users page |
+| TC-ADM-002 | TC-ADM-002-user-search.png | User search result |
+| TC-ADM-003 | TC-ADM-003-user-role-filter.png | User role filter |
+| TC-ADM-004 | TC-ADM-004-nationalities-list.png | Nationalities list |
+| TC-PIM-001 | TC-PIM-001-employee-list.png | Employee List page |
+| TC-PIM-002 | TC-PIM-002-employee-search.png | Employee search result |
+| TC-PIM-005 | TC-PIM-005-add-employee-form.png | Add Employee form |
+| TC-PIM-006 | TC-PIM-006-employee-reports.png | Employee Reports page |
+| TC-LEAVE-001 | TC-LEAVE-001-leave-list.png | Leave List page |
+| TC-LEAVE-004 | TC-LEAVE-004-assign-leave-form.png | Assign Leave form |
 
-Each screenshot should:
+## 5. Evidence Guidelines
 
-- Clearly show the relevant application behavior.
-- Be linked to its corresponding test case or defect.
-- Avoid unnecessary personal or sensitive information.
-- Represent actual test execution results.
-- Use a descriptive filename.
-
-## 5. Evidence Collection Guidelines
-
-- Capture screenshots during actual test execution.
-- Use screenshots to support important observations.
-- Capture relevant validation messages when applicable.
-- Do not create or modify screenshots to represent behavior that was not observed.
-- Avoid including sensitive personal information.
-- Link evidence to the relevant test case in execution documentation.
+- Screenshots represent observed application behavior.
+- Each screenshot uses a descriptive filename.
+- Screenshots support the corresponding test case.
+- Form screenshots document the interface only and do not indicate that records were submitted.
+- Screenshots must not be modified to represent behavior that was not observed.
+- Sensitive personal information should be avoided.
 
 ## 6. Current Evidence Status
 
-The initial manual execution cycle covered 16 detailed test cases:
+A total of 10 screenshots have been collected and uploaded.
 
-- 14 test cases passed.
-- 2 test cases were blocked.
-- 0 failed test cases were recorded.
+The evidence covers selected test cases from the Admin, PIM, and Leave modules.
 
-Screenshots have not yet been added to this folder.
+The screenshots provide visual support for the documented testing activities.
 
-Evidence collection remains an outstanding project activity. No screenshots are claimed until they are uploaded and verified.
+## 7. Limitations
 
-## 7. Planned Evidence
+Not every executed test case has a dedicated screenshot.
 
-Evidence may be added for:
-
-- Admin System Users page.
-- Admin username search.
-- Admin User Role filter.
-- Nationalities page and pagination.
-- PIM Employee List page.
-- Employee search results.
-- Employee search reset.
-- Add Employee form.
-- Employee Reports page.
-- Leave List page.
-- Assign Leave form.
-- Leave Configuration options.
-- Leave Reports options.
-- Blocked Leave filter behavior, where useful.
-
+The evidence folder contains selected examples of test execution rather than complete visual documentation of all 16 test cases.
