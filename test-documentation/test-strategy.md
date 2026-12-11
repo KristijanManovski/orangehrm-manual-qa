@@ -1,3 +1,4 @@
+
 # Test Strategy – OrangeHRM
 
 ## 1. Purpose
@@ -198,5 +199,44 @@ Testing avoids uncontrolled changes to shared demo data.
 
 The project deliverables include:
 
-- Application overview
--
+- Application overview.
+- Test strategy.
+- Test scenarios.
+- Detailed test cases.
+- Test environment documentation.
+- Test data documentation.
+- Test execution results.
+- Defect tracking documentation.
+- Retesting results.
+- Regression testing results.
+- Test evidence documentation.
+- Final test report.
+
+## 14. Current Project Status
+
+**Status: Initial Manual Test Execution Completed – Further Testing Pending**
+
+Current execution results:
+
+- 16 detailed test cases executed.
+- 14 PASS.
+- 2 BLOCKED.
+- 0 FAIL.
+- 0 confirmed defects recorded.
+
+The project also contains 79 documented high-level test scenarios. The 16 detailed test cases represent partial execution coverage, not completion of all scenarios.
+
+The following activities remain outstanding:
+
+- Collect and upload actual test screenshots.
+- Execute the prepared regression test cases.
+- Investigate and retry the two blocked Leave filter test cases when suitable demo data is available.
+- Expand detailed test coverage.
+- Perform retesting if confirmed defects are identified.
+- Update the final report after further execution.
+
+## 15. Conclusion
+
+This strategy provides a structured approach to manual functional testing of the selected OrangeHRM modules.
+
+The project documents the testing process, observed results, limitations, and remaining activities. Further execution and supporting evidence will improve the completeness of the QA portfolio.
